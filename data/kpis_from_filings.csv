@@ -1,0 +1,756 @@
+quarter,metric,vintage,value,source_url,filing_date
+2021Q1,assets_on_platform,latest,223000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,blockchain_rewards_revenue,first,10294000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,blockchain_rewards_revenue,latest,9251000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,consumer_trading_volume,first,120000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,consumer_trading_volume,latest,120000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,custodial_fee_revenue,first,23451000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,custodial_fee_revenue,latest,23451000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,earn_campaign_revenue,first,11111000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,earn_campaign_revenue,latest,11111000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,institutional_trading_volume,first,215000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,institutional_trading_volume,latest,215000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,interest_and_finance_fee_revenue,first,3320000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,interest_and_finance_fee_revenue,latest,3320000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,net_revenue,first,1596981000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,net_revenue,latest,1596981000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,other_revenue,first,204131000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,other_revenue,latest,204131000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,other_ss_reported,first,8225000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,other_ss_reported,latest,9268000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,subscription_services_revenue,first,56401000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,subscription_services_revenue,latest,56401000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,total_revenue,first,1801112000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,total_revenue,latest,1801112000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,total_trading_volume,first,335000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,total_trading_volume,latest,335000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,transaction_revenue,first,1540580000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,transaction_revenue,latest,1540580000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,txn_consumer,first,1455171000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,txn_consumer,latest,1455171000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q1,txn_institutional,first,85409000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000010/coin-20210331.htm,2021-05-14
+2021Q1,txn_institutional,latest,85409000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2021Q2,assets_on_platform,latest,180000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,blockchain_rewards_revenue,first,39022000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,blockchain_rewards_revenue,latest,34421000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,consumer_trading_volume,first,145000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,consumer_trading_volume,latest,145000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,custodial_fee_revenue,first,31698000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,custodial_fee_revenue,latest,31698000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,earn_campaign_revenue,first,16947000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,earn_campaign_revenue,latest,16947000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,institutional_trading_volume,first,317000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,institutional_trading_volume,latest,317000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,interest_and_finance_fee_revenue,first,6481000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,interest_and_finance_fee_revenue,latest,6481000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,net_revenue,first,2033011000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,net_revenue,latest,2033011000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,other_revenue,first,194951000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,other_revenue,latest,194951000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,other_ss_reported,first,8481000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,other_ss_reported,latest,13082000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,subscription_services_revenue,first,102629000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,subscription_services_revenue,latest,102629000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,total_revenue,first,2227962000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,total_revenue,latest,2227962000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,total_trading_volume,first,462000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,total_trading_volume,latest,462000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,transaction_revenue,first,1930382000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,transaction_revenue,latest,1930382000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,txn_consumer,first,1827951000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,txn_consumer,latest,1827951000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q2,txn_institutional,first,102431000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000026/coin-20210630.htm,2021-08-11
+2021Q2,txn_institutional,latest,102431000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2021Q3,assets_on_platform,latest,255000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,blockchain_rewards_revenue,first,81490000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,blockchain_rewards_revenue,latest,77039000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,consumer_trading_volume,first,93000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,consumer_trading_volume,latest,93000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,custodial_fee_revenue,first,31468000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,custodial_fee_revenue,latest,31468000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,earn_campaign_revenue,first,15172000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,earn_campaign_revenue,latest,15172000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,institutional_trading_volume,first,234000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,institutional_trading_volume,latest,234000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,interest_and_finance_fee_revenue,first,8389000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,interest_and_finance_fee_revenue,latest,8389000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,net_revenue,first,1234736000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,net_revenue,latest,1234736000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,other_revenue,first,77172000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,other_revenue,latest,77172000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,other_ss_reported,first,8561000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,other_ss_reported,latest,28184000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,subscription_services_revenue,first,145080000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,subscription_services_revenue,latest,145080000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,total_revenue,first,1311908000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,total_revenue,latest,1311908000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,total_trading_volume,first,327000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,total_trading_volume,latest,327000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,transaction_revenue,first,1089656000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,transaction_revenue,latest,1089656000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,txn_consumer,first,1021967000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,txn_consumer,latest,1021967000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q3,txn_institutional,first,67689000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm,2021-11-10
+2021Q3,txn_institutional,latest,67689000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2021Q4,assets_on_platform,latest,278000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm,2023-02-21
+2021Q4,blockchain_rewards_revenue,first,91999000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,blockchain_rewards_revenue,latest,102343000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,consumer_trading_volume,latest,177000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,custodial_fee_revenue,first,49677000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,custodial_fee_revenue,latest,49677000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,earn_campaign_revenue,first,19895000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,earn_campaign_revenue,latest,19895000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,institutional_trading_volume,latest,370000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,interest_and_finance_fee_revenue,first,7645000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,interest_and_finance_fee_revenue,latest,7645000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,net_revenue,first,2490026000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,net_revenue,latest,2490026000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,other_revenue,first,8437000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,other_revenue,latest,8437000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,other_ss_reported,first,44161000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,other_ss_reported,latest,53712000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,subscription_services_revenue,first,213377000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,subscription_services_revenue,latest,213377000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,total_revenue,first,2498463000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,total_revenue,latest,2498463000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,total_trading_volume,latest,547000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,transaction_revenue,first,2276649000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,transaction_revenue,latest,2276649000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,txn_consumer,first,2185904000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,txn_consumer,latest,2185904000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2021Q4,txn_institutional,first,90745000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978821000071/coin-20210930.htm (9M),2022-02-25
+2021Q4,txn_institutional,latest,90745000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q1,assets_on_platform,latest,256000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,blockchain_rewards_revenue,first,81895000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,blockchain_rewards_revenue,latest,81895000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,consumer_trading_volume,first,74000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,consumer_trading_volume,latest,74000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,custodial_fee_revenue,first,31694000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,custodial_fee_revenue,latest,31694000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,earn_campaign_revenue,first,5906000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,earn_campaign_revenue,latest,5906000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,institutional_trading_volume,first,235000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,institutional_trading_volume,latest,235000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,interest_and_finance_fee_revenue,first,10454000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,interest_and_finance_fee_revenue,latest,10454000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,net_revenue,first,1164891000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,net_revenue,latest,1164891000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,other_revenue,first,1545000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,other_revenue,latest,1545000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,other_ss_reported,first,21906000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,other_ss_reported,latest,27812000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,subscription_services_revenue,first,151855000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,subscription_services_revenue,latest,151855000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,total_revenue,first,1166436000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,total_revenue,latest,1166436000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,total_trading_volume,first,309000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,total_trading_volume,latest,309000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,transaction_revenue,first,1013036000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,transaction_revenue,latest,1013036000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,txn_consumer,first,965841000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,txn_consumer,latest,965841000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q1,txn_institutional,first,47195000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000048/coin-20220331.htm,2022-05-10
+2022Q1,txn_institutional,latest,47195000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2022Q2,assets_on_platform,latest,96000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,blockchain_rewards_revenue,first,68410000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,blockchain_rewards_revenue,latest,68410000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,consumer_trading_volume,first,46000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,consumer_trading_volume,latest,46000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,custodial_fee_revenue,first,22178000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,custodial_fee_revenue,latest,22178000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,earn_campaign_revenue,first,2495000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,earn_campaign_revenue,latest,2495000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,institutional_trading_volume,first,171000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,institutional_trading_volume,latest,171000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,interest_and_finance_fee_revenue,first,32514000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,interest_and_finance_fee_revenue,latest,32514000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,net_revenue,first,802603000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,net_revenue,latest,802603000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,other_revenue,first,5722000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,other_revenue,latest,5722000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,other_ss_reported,first,21793000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,other_ss_reported,latest,24288000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,subscription_services_revenue,first,147390000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,subscription_services_revenue,latest,147390000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,total_revenue,first,808325000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,total_revenue,latest,808325000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,total_trading_volume,first,217000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,total_trading_volume,latest,217000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,transaction_revenue,first,655213000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,transaction_revenue,latest,655213000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,txn_consumer,first,616212000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,txn_consumer,latest,616212000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q2,txn_institutional,first,39001000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000085/coin-20220630.htm,2022-08-09
+2022Q2,txn_institutional,latest,39001000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2022Q3,assets_on_platform,latest,101000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,blockchain_rewards_revenue,first,62759000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,blockchain_rewards_revenue,latest,62759000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,consumer_trading_volume,first,26000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,consumer_trading_volume,latest,26000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,custodial_fee_revenue,first,14532000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,custodial_fee_revenue,latest,14532000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,institutional_trading_volume,first,133000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,institutional_trading_volume,latest,133000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,interest_and_finance_fee_revenue,first,101778000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,interest_and_finance_fee_revenue,latest,24920000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,net_revenue,first,576375000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,net_revenue,latest,576375000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,other_revenue,first,13964000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,other_revenue,latest,13964000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,other_ss_reported,first,31438000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,other_ss_reported,latest,31438000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,stablecoin_revenue,first,76858000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,stablecoin_revenue,latest,76858000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,subscription_services_revenue,first,210507000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,subscription_services_revenue,latest,210507000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,total_revenue,first,590339000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,total_revenue,latest,590339000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,total_trading_volume,first,159000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,total_trading_volume,latest,159000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,transaction_revenue,first,365868000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,transaction_revenue,latest,365868000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,txn_consumer,first,346091000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,txn_consumer,latest,346091000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q3,txn_institutional,first,19777000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm,2022-11-03
+2022Q3,txn_institutional,latest,19777000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2022Q4,assets_on_platform,latest,80000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm,2023-02-21
+2022Q4,blockchain_rewards_revenue,first,62443000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,blockchain_rewards_revenue,latest,62443000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,consumer_trading_volume,first,20000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,consumer_trading_volume,latest,20000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,custodial_fee_revenue,first,11443000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,custodial_fee_revenue,latest,11443000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,institutional_trading_volume,first,125000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,institutional_trading_volume,latest,125000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,interest_and_finance_fee_revenue,first,182210000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,interest_and_finance_fee_revenue,latest,36477000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,net_revenue,first,604946000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,net_revenue,latest,604946000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,other_revenue,first,24162000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,other_revenue,latest,24162000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,other_ss_reported,first,26724000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,other_ss_reported,latest,26724000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,stablecoin_revenue,first,145733000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,stablecoin_revenue,latest,145733000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,subscription_services_revenue,first,282820000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,subscription_services_revenue,latest,282820000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,total_revenue,first,629108000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,total_revenue,latest,629108000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,total_trading_volume,first,145000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,total_trading_volume,latest,145000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,transaction_revenue,first,322126000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,transaction_revenue,latest,322126000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,txn_consumer,first,308755000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,txn_consumer,latest,308755000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2022Q4,txn_institutional,first,13371000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978822000116/coin-20220930.htm (9M),2023-02-21
+2022Q4,txn_institutional,latest,13371000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q1,blockchain_rewards_revenue,first,73749000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,blockchain_rewards_revenue,latest,73749000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,consumer_trading_volume,first,21000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,consumer_trading_volume,latest,21000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,custodial_fee_revenue,first,17043000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,custodial_fee_revenue,latest,17043000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,institutional_trading_volume,first,124000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,institutional_trading_volume,latest,124000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,interest_and_finance_fee_revenue,first,240822000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,interest_and_finance_fee_revenue,latest,43313000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,net_revenue,first,736398000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,net_revenue,latest,736398000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,other_revenue,first,36131000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,other_revenue,latest,36131000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,other_ss_reported,first,30071000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,other_ss_reported,latest,28682000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,stablecoin_revenue,first,198898000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,stablecoin_revenue,latest,198898000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,subscription_services_revenue,first,361685000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,subscription_services_revenue,latest,361685000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,total_revenue,first,772529000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,total_revenue,latest,772529000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,total_trading_volume,first,145000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,total_trading_volume,latest,145000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,transaction_revenue,first,374713000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,transaction_revenue,latest,374713000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,txn_consumer,first,352402000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,txn_consumer,latest,329152000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,txn_institutional,first,22311000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm,2023-05-04
+2023Q1,txn_institutional,latest,22311000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,txn_other,first,23250000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q1,txn_other,latest,23250000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2023Q2,blockchain_rewards_revenue,first,87613000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,blockchain_rewards_revenue,latest,87613000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,consumer_trading_volume,first,14000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,consumer_trading_volume,latest,14000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,custodial_fee_revenue,first,16992000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,custodial_fee_revenue,latest,16992000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,institutional_trading_volume,first,78000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,institutional_trading_volume,latest,78000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,interest_and_finance_fee_revenue,first,201364000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,interest_and_finance_fee_revenue,latest,51932000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,net_revenue,first,662500000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,net_revenue,latest,662500000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,other_revenue,first,45411000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,other_revenue,latest,45411000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,other_ss_reported,first,29433000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,other_ss_reported,latest,27471000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,stablecoin_revenue,first,151394000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,stablecoin_revenue,latest,151394000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,subscription_services_revenue,first,335402000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,subscription_services_revenue,latest,335402000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,total_revenue,first,707911000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,total_revenue,latest,707911000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,total_trading_volume,first,92000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,total_trading_volume,latest,92000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,transaction_revenue,first,327098000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,transaction_revenue,latest,327098000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,txn_consumer,first,310037000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,txn_consumer,latest,288971000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,txn_institutional,first,17061000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm,2023-08-03
+2023Q2,txn_institutional,latest,17061000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,txn_other,first,21066000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q2,txn_other,latest,21066000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2023Q3,avg_usdc_in_products,latest,3000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2023Q3,blockchain_rewards_revenue,first,74461000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,blockchain_rewards_revenue,latest,74461000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,consumer_trading_volume,first,11000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,consumer_trading_volume,latest,11000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,custodial_fee_revenue,first,15805000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,custodial_fee_revenue,latest,15805000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,institutional_trading_volume,first,65000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,institutional_trading_volume,latest,65000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,interest_and_finance_fee_revenue,first,39467000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,interest_and_finance_fee_revenue,latest,42517000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,net_revenue,first,623004000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,net_revenue,latest,623004000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,other_revenue,first,51144000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,other_revenue,latest,51144000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,other_ss_reported,first,32339000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,other_ss_reported,latest,29289000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,stablecoin_revenue,first,172357000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,stablecoin_revenue,latest,172357000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,subscription_services_revenue,first,334429000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,subscription_services_revenue,latest,334429000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,total_revenue,first,674148000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,total_revenue,latest,674148000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,total_trading_volume,first,76000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,total_trading_volume,latest,76000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,transaction_revenue,first,288575000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,transaction_revenue,latest,288575000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,txn_consumer,first,274505000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,txn_consumer,latest,246980000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,txn_institutional,first,14070000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm,2023-11-02
+2023Q3,txn_institutional,latest,14070000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,txn_other,first,27525000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q3,txn_other,latest,27525000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2023Q4,assets_on_platform,latest,191000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm,2025-02-13
+2023Q4,avg_usdc_in_products,latest,3000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2023Q4,blockchain_rewards_revenue,first,95061000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,blockchain_rewards_revenue,latest,95061000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,consumer_trading_volume,first,29000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,consumer_trading_volume,latest,29000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm (9M),2025-02-13
+2023Q4,custodial_fee_revenue,first,19662000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,custodial_fee_revenue,latest,19662000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,institutional_trading_volume,first,126000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,institutional_trading_volume,latest,126000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm (9M),2025-02-13
+2023Q4,interest_and_finance_fee_revenue,first,42554000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,interest_and_finance_fee_revenue,latest,42554000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,net_revenue,first,904638000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,net_revenue,latest,904638000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,other_revenue,first,49157000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,other_revenue,latest,49157000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,other_ss_reported,first,46496000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,other_ss_reported,latest,46496000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,stablecoin_revenue,first,171597000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,stablecoin_revenue,latest,171597000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,subscription_services_revenue,first,375370000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,subscription_services_revenue,latest,375370000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,total_revenue,first,953795000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,total_revenue,latest,953795000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm (9M),2025-02-13
+2023Q4,total_trading_volume,first,155000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,total_trading_volume,latest,155000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm (9M),2025-02-13
+2023Q4,transaction_revenue,first,529268000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,transaction_revenue,latest,529268000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,txn_consumer,first,492546000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,txn_consumer,latest,492546000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,txn_institutional,first,36722000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2023Q4,txn_institutional,latest,36722000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm (9M),2024-02-15
+2024Q1,assets_on_platform,latest,323000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,avg_usdc_in_products,latest,4000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2024Q1,blockchain_rewards_revenue,first,150929000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,blockchain_rewards_revenue,latest,150929000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,consumer_trading_volume,first,56000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,consumer_trading_volume,latest,56000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,custodial_fee_revenue,first,32341000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,custodial_fee_revenue,latest,32341000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,institutional_trading_volume,first,256000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,institutional_trading_volume,latest,256000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,interest_and_finance_fee_revenue,first,66663000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,interest_and_finance_fee_revenue,latest,66663000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,net_revenue,first,1587677000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,net_revenue,latest,1587677000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,other_revenue,first,49893000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,other_revenue,latest,49893000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,other_ss_reported,first,63686000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,other_ss_reported,latest,96027000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,stablecoin_revenue,first,197317000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,stablecoin_revenue,latest,197317000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,subscription_services_revenue,first,510936000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,subscription_services_revenue,latest,510936000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,total_revenue,first,1637570000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,total_revenue,latest,1637570000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,total_trading_volume,first,312000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,total_trading_volume,latest,312000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,transaction_revenue,first,1076741000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,transaction_revenue,latest,1076741000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,txn_consumer,first,935212000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,txn_consumer,latest,935212000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,txn_institutional,first,85392000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,txn_institutional,latest,85392000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q1,txn_other,first,56137000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm,2024-05-02
+2024Q1,txn_other,latest,56137000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2024Q2,assets_on_platform,latest,261000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,avg_usdc_in_products,latest,6000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2024Q2,blockchain_rewards_revenue,first,185139000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,blockchain_rewards_revenue,latest,185139000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,consumer_trading_volume,first,37000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,consumer_trading_volume,latest,37000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,custodial_fee_revenue,first,34505000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,custodial_fee_revenue,latest,34505000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,institutional_trading_volume,first,189000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,institutional_trading_volume,latest,189000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,interest_and_finance_fee_revenue,first,69400000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,interest_and_finance_fee_revenue,latest,69400000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,net_revenue,first,1379942000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,net_revenue,latest,1379942000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,other_revenue,first,69686000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,other_revenue,latest,69686000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,other_ss_reported,first,69560000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,other_ss_reported,latest,104065000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,stablecoin_revenue,first,240436000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,stablecoin_revenue,latest,240436000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,subscription_services_revenue,first,599040000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,subscription_services_revenue,latest,599040000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,total_revenue,first,1449628000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,total_revenue,latest,1449628000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,total_trading_volume,first,226000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,total_trading_volume,latest,226000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,transaction_revenue,first,780902000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,transaction_revenue,latest,780902000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,txn_consumer,first,664772000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,txn_consumer,latest,664772000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,txn_institutional,first,63624000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,txn_institutional,latest,63624000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q2,txn_other,first,52506000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm,2024-08-01
+2024Q2,txn_other,latest,52506000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2024Q3,assets_on_platform,latest,264000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,avg_usdc_in_products,latest,7000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2024Q3,blockchain_rewards_revenue,first,154815000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,blockchain_rewards_revenue,latest,154815000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,consumer_trading_volume,first,34000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,consumer_trading_volume,latest,34000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,custodial_fee_revenue,first,31723000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,custodial_fee_revenue,latest,31723000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,institutional_trading_volume,first,151000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,institutional_trading_volume,latest,151000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,interest_and_finance_fee_revenue,first,63987000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,interest_and_finance_fee_revenue,latest,63987000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,net_revenue,first,1128597000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,net_revenue,latest,1128597000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,other_revenue,first,76596000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,other_revenue,latest,76596000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,other_ss_reported,first,58712000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,other_ss_reported,latest,90435000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,stablecoin_revenue,first,246856000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,stablecoin_revenue,latest,246856000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,subscription_services_revenue,first,556093000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,subscription_services_revenue,latest,556093000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,total_revenue,first,1205193000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,total_revenue,latest,1205193000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,total_trading_volume,first,185000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,total_trading_volume,latest,185000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,transaction_revenue,first,572504000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,transaction_revenue,latest,572504000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,txn_consumer,first,483261000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,txn_consumer,latest,483261000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,txn_institutional,first,55293000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,txn_institutional,latest,55293000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q3,txn_other,first,33950000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm,2024-10-30
+2024Q3,txn_other,latest,33950000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2024Q4,assets_on_platform,latest,404000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm,2026-02-12
+2024Q4,avg_usdc_in_products,latest,8000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2024Q4,blockchain_rewards_revenue,first,214874000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,blockchain_rewards_revenue,latest,214874000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,consumer_trading_volume,first,94000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm (9M),2025-02-13
+2024Q4,consumer_trading_volume,latest,97000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,institutional_trading_volume,first,345000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm (9M),2025-02-13
+2024Q4,institutional_trading_volume,latest,369000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,interest_and_finance_fee_revenue,first,65749000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,interest_and_finance_fee_revenue,latest,65749000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,net_revenue,first,2197030000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,net_revenue,latest,2197030000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,other_revenue,first,74607000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,other_revenue,latest,74607000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,other_ss_reported,first,134586000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,other_ss_reported,latest,134586000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,stablecoin_revenue,first,225855000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,stablecoin_revenue,latest,225855000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,subscription_services_revenue,first,641064000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,subscription_services_revenue,latest,641064000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,total_revenue,first,2271637000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm (9M),2025-02-13
+2024Q4,total_revenue,latest,2271637000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,total_trading_volume,first,439000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm (9M),2025-02-13
+2024Q4,total_trading_volume,latest,466000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,transaction_revenue,first,1555966000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,transaction_revenue,latest,1555966000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,txn_consumer,first,1347077000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,txn_consumer,latest,1347077000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,txn_institutional,first,141289000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,txn_institutional,latest,141289000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,txn_other,first,67600000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2024Q4,txn_other,latest,67600000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q1,assets_on_platform,latest,328000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,avg_usdc_in_products,latest,12000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q1,blockchain_rewards_revenue,first,196592000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,blockchain_rewards_revenue,latest,196592000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,consumer_trading_volume,first,78000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,consumer_trading_volume,latest,79000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,institutional_trading_volume,first,315000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,institutional_trading_volume,latest,322000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,interest_and_finance_fee_revenue,first,63086000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,interest_and_finance_fee_revenue,latest,63086000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,net_revenue,first,1960319000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,net_revenue,latest,1936821000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,other_revenue,first,73976000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,other_revenue,latest,97474000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,other_ss_reported,first,140898000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,other_ss_reported,latest,140898000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,stablecoin_revenue,first,297535000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,stablecoin_revenue,latest,274037000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,subscription_services_revenue,first,698111000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,subscription_services_revenue,latest,674613000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,total_revenue,first,2034295000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,total_revenue,latest,2034295000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,total_trading_volume,first,393000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,total_trading_volume,latest,401000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,transaction_revenue,first,1262208000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,transaction_revenue,latest,1262208000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,txn_consumer,first,1095506000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,txn_consumer,latest,1095506000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,txn_institutional,first,98888000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,txn_institutional,latest,98888000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q1,txn_other,first,67814000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm,2025-05-08
+2025Q1,txn_other,latest,67814000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2025Q2,assets_on_platform,latest,425000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,avg_usdc_in_products,latest,14000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q2,blockchain_rewards_revenue,first,144535000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,blockchain_rewards_revenue,latest,144535000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,consumer_trading_volume,first,43000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,consumer_trading_volume,latest,43000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,institutional_trading_volume,first,194000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,institutional_trading_volume,latest,194000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,interest_and_finance_fee_revenue,first,59316000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,interest_and_finance_fee_revenue,latest,59316000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,net_revenue,first,1420096000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,net_revenue,latest,1396513000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,other_revenue,first,77112000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,other_revenue,latest,100695000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,other_ss_reported,first,119478000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,other_ss_reported,latest,119478000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,stablecoin_revenue,first,332497000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,stablecoin_revenue,latest,308914000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,subscription_services_revenue,first,655826000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,subscription_services_revenue,latest,632243000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,total_revenue,first,1497208000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,total_revenue,latest,1497208000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,total_trading_volume,first,237000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,total_trading_volume,latest,237000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,transaction_revenue,first,764270000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,transaction_revenue,latest,764270000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,txn_consumer,first,649908000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,txn_consumer,latest,649908000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,txn_institutional,first,60819000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,txn_institutional,latest,60819000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q2,txn_other,first,53543000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm,2025-07-31
+2025Q2,txn_other,latest,53543000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2025Q3,assets_on_platform,latest,515900000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,avg_usdc_in_products,latest,15000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q3,blockchain_rewards_revenue,first,184647000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,blockchain_rewards_revenue,latest,184647000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,coinbase_total_trading_volume,latest,1249100000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q3,consumer_spot_volume,latest,57400000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q3,consumer_trading_volume,first,59000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,consumer_trading_volume,latest,59000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,crypto_derivatives_volume,latest,843800000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q3,institutional_spot_volume,latest,236900000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q3,institutional_trading_volume,first,236000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,institutional_trading_volume,latest,236000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,interest_and_finance_fee_revenue,first,64758000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,interest_and_finance_fee_revenue,latest,64758000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,net_revenue,first,1792984000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,net_revenue,latest,1762857000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,other_derivatives_volume,latest,2000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q3,other_revenue,first,75709000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,other_revenue,latest,105836000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,other_ss_reported,first,142658000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,other_ss_reported,latest,142658000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,spot_trading_volume,latest,294300000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q3,stablecoin_revenue,first,354661000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,stablecoin_revenue,latest,324534000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,stablecoin_trading_volume,latest,11000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q3,subscription_services_revenue,first,746724000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,subscription_services_revenue,latest,716597000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,total_revenue,first,1868693000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,total_revenue,latest,1868693000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,total_trading_volume,first,295000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,total_trading_volume,latest,295000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,transaction_revenue,first,1046260000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,transaction_revenue,latest,1046260000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,txn_consumer,first,843544000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,txn_consumer,latest,843544000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,txn_institutional,first,135009000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,txn_institutional,latest,135009000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q3,txn_other,first,67707000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm,2025-10-30
+2025Q3,txn_other,latest,67707000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2025Q4,assets_on_platform,latest,376000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm,2026-02-12
+2025Q4,avg_usdc_in_products,latest,18000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q4,blockchain_rewards_revenue,first,151631000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,blockchain_rewards_revenue,latest,151631000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,coinbase_total_trading_volume,latest,1685100000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q4,consumer_spot_volume,latest,53700000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q4,consumer_trading_volume,first,59000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,consumer_trading_volume,latest,59000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,crypto_derivatives_volume,latest,1318500000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q4,institutional_spot_volume,latest,207800000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q4,institutional_trading_volume,first,237000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,institutional_trading_volume,latest,237000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,interest_and_finance_fee_revenue,first,59887000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,interest_and_finance_fee_revenue,latest,59887000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,net_revenue,first,1710039000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,net_revenue,latest,1710039000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,other_derivatives_volume,latest,13400000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q4,other_revenue,first,71090000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,other_revenue,latest,71090000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,other_ss_reported,first,151741000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,other_ss_reported,latest,151741000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,spot_trading_volume,latest,261500000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q4,stablecoin_revenue,first,364128000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,stablecoin_revenue,latest,364128000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,stablecoin_trading_volume,latest,9700000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2025Q4,subscription_services_revenue,first,727387000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,subscription_services_revenue,latest,727387000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,total_revenue,first,1781129000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,total_revenue,latest,1781129000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,total_trading_volume,first,296000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,total_trading_volume,latest,296000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,transaction_revenue,first,982652000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,transaction_revenue,latest,982652000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,txn_consumer,first,733877000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,txn_consumer,latest,733877000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,txn_institutional,first,184951000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,txn_institutional,latest,184951000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,txn_other,first,63824000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2025Q4,txn_other,latest,63824000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm (FY) less https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm (9M),2026-02-12
+2026Q1,assets_on_platform,latest,294000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,avg_usdc_in_products,latest,19000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q1,blockchain_rewards_revenue,first,100849000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,blockchain_rewards_revenue,latest,100849000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,coinbase_total_trading_volume,latest,1371400000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q1,consumer_spot_volume,latest,33799999999.999996,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q1,consumer_trading_volume,first,36000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,consumer_trading_volume,latest,36000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,crypto_derivatives_volume,latest,1032099999999.9999,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q1,institutional_spot_volume,latest,158700000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q1,institutional_trading_volume,first,166000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,institutional_trading_volume,latest,166000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,interest_and_finance_fee_revenue,first,67805000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,interest_and_finance_fee_revenue,latest,67805000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,net_revenue,first,1339348000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,net_revenue,latest,1339348000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,other_derivatives_volume,latest,53900000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q1,other_revenue,first,73634000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,other_revenue,latest,73634000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,other_ss_reported,first,109434000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,other_ss_reported,latest,109434000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,spot_trading_volume,latest,192500000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q1,stablecoin_revenue,first,305435000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,stablecoin_revenue,latest,305435000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,stablecoin_trading_volume,latest,9800000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q1,subscription_services_revenue,first,583523000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,subscription_services_revenue,latest,583523000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,total_revenue,first,1412982000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,total_revenue,latest,1412982000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,total_trading_volume,first,202000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,total_trading_volume,latest,202000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,transaction_revenue,first,755825000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,transaction_revenue,latest,755825000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,txn_consumer,first,566899000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,txn_consumer,latest,566899000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,txn_institutional,first,135726000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,txn_institutional,latest,135726000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,txn_other,first,53200000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q1,txn_other,latest,53200000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm,2026-05-07
+2026Q2,assets_on_platform,latest,245900000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,avg_usdc_in_products,latest,20000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q2,blockchain_rewards_revenue,first,83342000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,blockchain_rewards_revenue,latest,83342000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,coinbase_total_trading_volume,latest,1299700000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q2,consumer_spot_volume,latest,25800000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q2,crypto_derivatives_volume,latest,1027000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q2,institutional_spot_volume,latest,120600000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q2,interest_and_finance_fee_revenue,first,66128000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,interest_and_finance_fee_revenue,latest,66128000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,net_revenue,first,1154301000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,net_revenue,latest,1154301000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,other_derivatives_volume,latest,33600000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q2,other_revenue,first,65767000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,other_revenue,latest,65767000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,other_ss_reported,first,113528000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,other_ss_reported,latest,113528000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,spot_trading_volume,latest,146400000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q2,stablecoin_revenue,first,292147000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,stablecoin_revenue,latest,292147000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,stablecoin_trading_volume,latest,7500000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q2,subscription_services_revenue,first,555145000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,subscription_services_revenue,latest,555145000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,total_revenue,first,1220068000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,total_revenue,latest,1220068000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,transaction_revenue,first,599156000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,transaction_revenue,latest,599156000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,txn_consumer,first,451670000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,txn_consumer,latest,451670000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,txn_institutional,first,100073000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,txn_institutional,latest,100073000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,txn_other,first,47413000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q2,txn_other,latest,47413000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm,2026-07-30
+2026Q3,assets_on_platform,latest,376600000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,avg_usdc_in_products,latest,22000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q3,blockchain_rewards_revenue,first,85738000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,blockchain_rewards_revenue,latest,85738000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,coinbase_total_trading_volume,latest,1213800000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q3,consumer_spot_volume,latest,23400000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q3,crypto_derivatives_volume,latest,963000000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q3,institutional_spot_volume,latest,111100000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q3,interest_and_finance_fee_revenue,first,68560000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,interest_and_finance_fee_revenue,latest,68560000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,net_revenue,first,1160462000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,net_revenue,latest,1160462000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,other_derivatives_volume,latest,22900000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q3,other_revenue,first,55120000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,other_revenue,latest,55120000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,other_ss_reported,first,109035000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,other_ss_reported,latest,109035000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,spot_trading_volume,latest,134500000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q3,stablecoin_revenue,first,306905000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,stablecoin_revenue,latest,306905000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,stablecoin_trading_volume,latest,14400000000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm,2026-10-29
+2026Q3,subscription_services_revenue,first,570238000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,subscription_services_revenue,latest,570238000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,total_revenue,first,1215582000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,total_revenue,latest,1215582000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,transaction_revenue,first,590224000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,transaction_revenue,latest,590224000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,txn_consumer,first,450112000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,txn_consumer,latest,450112000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,txn_institutional,first,91650000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,txn_institutional,latest,91650000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,txn_other,first,48462000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29
+2026Q3,txn_other,latest,48462000.0,https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm,2026-10-29

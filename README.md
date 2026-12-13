@@ -1,0 +1,37 @@
+# Coinbase Bayesian revenue nowcast
+
+Independent research estimating Coinbase's Q4 2026 revenue, and the range of outcomes for 2027. The prior comes from
+the company's own disclosures; it is updated with free daily market data, and crypto-market randomness is
+simulated rather than assumed away.
+
+> **Not investment advice.** This is an independent statistical exercise built only from public data. It may
+> contain errors, and nothing here is a recommendation to buy or sell any security.
+
+## Status
+
+- [x] Data refresh scripts (Coinbase Exchange, DefiLlama, FRED, SEC EDGAR)
+- [x] Step 1: reported KPIs and disclosures from SEC filings (`data/reported_kpis.csv`, `data/disclosures.csv`)
+- [x] Step 2: EDA and mappings (`reports/figures/`), including the post-spike volume decay analysis
+- [ ] Steps 3-8: state-space mappings, daily nowcast, stablecoin model, Monte Carlo, backtest, notebook
+
+## Reproduce
+
+```bash
+uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
+export SEC_USER_AGENT="<your name or org> <contact email>"   # SEC requires a contact identifier
+.venv/bin/python scripts/fetch_edgar.py
+.venv/bin/python scripts/extract_filings.py
+.venv/bin/python scripts/build_reported_kpis.py
+.venv/bin/python scripts/build_quarterly.py
+.venv/bin/python scripts/eda_step2.py
+.venv/bin/python scripts/eda_spike_decay.py
+```
+
+## Data sources
+
+- Coinbase Exchange public market-data API (daily candles), https://api.exchange.coinbase.com
+- DefiLlama stablecoins API (USDC circulating supply), https://stablecoins.llama.fi
+- FRED, Federal Reserve Bank of St. Louis (DFF, DTB3, SOFR, DEXUSEU, DEXUSUK), https://fred.stlouisfed.org
+- SEC EDGAR (Coinbase Global, Inc., CIK 1679788: 8-K Ex. 99.1 shareholder letters, 10-Q, 10-K, XBRL company facts), https://www.sec.gov/edgar
+
+See `data/README.md` for the details of each file.

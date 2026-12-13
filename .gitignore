@@ -1,0 +1,15 @@
+# Data: ignore everything except the README and small sourced CSVs
+data/*
+!data/README.md
+!data/reported_kpis.csv
+!data/disclosures.csv
+!data/quarterly_mapping.csv
+!data/kpis_from_filings.csv
+!data/volume_spikes.csv
+!data/partial_quarter_check.csv
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

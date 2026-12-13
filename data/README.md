@@ -1,0 +1,49 @@
+# Coinbase nowcast: starter data (pulled 2026-12-13)
+
+All files are Parquet (open with `pd.read_parquet` or DuckDB). Dates are UTC calendar days.
+The last complete day is 2026-12-12 (the partial 2026-12-13 day was dropped).
+
+| File | Grain | Source | Notes |
+|---|---|---|---|
+| `coinbase_exchange_daily_candles.parquet` | product x day, 2019-01-01 to 2026-12-12 | Coinbase Exchange public API `/products/{id}/candles` (granularity 86400) | 763 products quoted in USD, USDC, USDT, EUR and GBP, **including 290 delisted** (keeps history, avoiding survivorship bias). `volume_base` is in the base asset; `volume_usd = volume_base x close x usd_per_quote` (EUR/GBP via FRED). `is_stable_base` flags stablecoin-vs-fiat pairs. |
+| `coinbase_exchange_daily_volume.parquet` | day | Built from the candles | Total USD volume excluding stablecoin-base pairs, plus BTC/ETH/SOL/XRP volume, BTC/ETH/SOL closes, BTC 30-day realized vol (annualized). `products_traded` = products with volume > 0. |
+| `usdc_circulating_daily.parquet` | day, 2018 onward | DefiLlama `stablecoins.llama.fi/stablecoin/2` | USDC circulating supply in USD, all chains. |
+| `rates_fx_daily.parquet` | day | FRED: DFF, DTB3, SOFR, DEXUSEU, DEXUSUK | Business days only; forward-fill as needed. |
+
+Caveats
+- This is Coinbase **Exchange** (order book) volume only. It is not Coinbase's retail app volume or reported "consumer spot volume", which appear only in filings. The mapping between them is a latent variable to estimate.
+- Pairs not quoted in USD, USDC, USDT, EUR or GBP (e.g. crypto-to-crypto such as ETH-BTC) are excluded; they are a small share of volume.
+- Coinbase's reported KPIs (revenue lines, consumer/institutional volume, outlook and partial-quarter disclosures) are not included here. Build them from SEC filings, citing each figure.
+
+## Built in this repo (small, sourced CSVs; tracked in git)
+
+| File | Built by | Notes |
+|---|---|---|
+| `reported_kpis.csv` | `scripts/build_reported_kpis.py` | One row per quarter, Q1'21 to Q3'26, in USD. Revenue lines on the company's latest (restated) presentation, plus `*_first` columns as first reported. Total revenue is cross-checked against XBRL `us-gaap:Revenues` (all 23 quarters match). Legacy trading volumes, spot/derivatives/stablecoin volumes, average USDC held in Coinbase products, assets on platform. `definition_flags` lists the definition changes that apply to each quarter; `source_*` columns give the filing URLs. |
+| `kpis_from_filings.csv` | `scripts/extract_filings.py` | Long format: quarter, metric, vintage (`first`/`latest`), value, source URL, filing date. Q4 = FY less 9M YTD of the same basis. |
+| `disclosures.csv` | `scripts/extract_filings.py` | Partial-quarter transaction revenue and S&S outlooks: disclosure date, quarter, values, window, source URL, and `exact_text`, which the script requires to match the filing verbatim. |
+| `quarterly_mapping.csv` | `scripts/build_quarterly.py` | Public daily data by quarter joined to the KPIs, with take rates and mapping ratios. |
+| `partial_quarter_check.csv` | `scripts/eda_step2.py` | Transaction revenue per $ of exchange volume inside each partial-quarter window vs the full quarter. |
+| `volume_spikes.csv` | `scripts/eda_spike_decay.py` | Past exchange-volume spikes and their decay. |
+
+`raw/` (gitignored) holds downloaded filings. Refresh scripts: `refresh_coinbase_candles.py`, `refresh_usdc.py`, `refresh_fred.py`, `fetch_edgar.py` (set `SEC_USER_AGENT` in the environment).
+
+### Definitions and known gaps in the reported KPIs
+
+- **Stablecoin revenue** is a separate line from Q3'22 on the restated basis; before that USDC income sat in interest income. First-reported Q3'22-Q1'23 interest income includes USDC.
+- **2026 reclassification**: the 2026 10-Qs moved part of 2025 stablecoin revenue into corporate interest and other income. Q4'25 is restated from the Q1'26 deck's Financial Recap (S&S $694.5M, other income $104.0M); restated Q4'25 stablecoin revenue is derived as first-reported less the $32.9M S&S change.
+- **Trading volume**: the legacy metric (spot plus stablecoin trading; rounded to $1B; Q4 = FY less 9M) was last reported for Q1'26. From Q2'26 only the decks' Crypto Spot Trading Volume (Q3'25 onward, $0.1B precision) is available. The analysis splices the two using their Q3'25-Q1'26 overlap (legacy/spot = 1.064 for consumer).
+- **Consumer transaction revenue** includes prediction markets (launched Dec 2025) and consumer derivatives, which are not in spot volume, so the consumer take rate on spot volume is overstated from Q4'25.
+- **Assets on platform** were not reported for Q1-Q3'23. **Average USDC held in Coinbase products** is available from Q3'23 (deck chart, $1B precision).
+- **Shareholder letters** for Q3'21, Q4'21, Q3'23, Q4'23 and Q1'24 were not retrieved by the first run of `fetch_edgar.py` (it picked an XBRL viewer page). The script now selects Ex. 99.1 by document type; re-running it fills the Q4'23 and Q1'24 partial-quarter and outlook disclosures. Revenue and volume for those quarters come from the 10-Q/10-K and are complete.
+
+## Notes on specific data points
+
+- **Fed funds, 2026-12-10 (3.89% -> 4.14%).** This is a policy move, not a technical effect: FRED's target range
+  (DFEDTARL/DFEDTARU) moved from 3.75-4.00% to 4.00-4.25% and IORB from 3.90% to 4.15%, both effective 2026-12-10.
+  The 3-month bill had already priced it (it rose from ~4.00% in late October to 4.26% by Dec 7). Month-end effects
+  are visible separately and are small (SOFR 4.03% on Nov 30).
+- **EUR/GBP FX** in `rates_fx_daily.parquet` ends 2026-12-04; candles after that use the last available rate.
+  EUR and GBP pairs were 3.2% of exchange volume in Q3'26.
+- `volume_spikes.csv` (built by `scripts/eda_spike_decay.py`): past exchange-volume spikes and their decay, used to
+  calibrate the post-spike path in the Monte Carlo.
