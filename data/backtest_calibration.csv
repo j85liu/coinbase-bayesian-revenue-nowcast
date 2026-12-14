@@ -1,10 +1,28 @@
-subset,n,quarters,in_50,in_80,mean_pit,median_abs_log_err,median_p90_over_p10
-all as-of dates,1095.0,12.0,0.5151,0.842,0.4407,0.1173,1.9713
-before the disclosure,423.0,12.0,0.6785,0.9054,0.5118,0.1787,3.3686
-after the disclosure,672.0,12.0,0.4122,0.8021,0.3959,0.0976,1.5281
-days left 0 (quarter over),12.0,12.0,0.3333,0.75,0.4249,0.0731,1.2181
-days left 1-15,180.0,12.0,0.3333,0.8056,0.3849,0.0819,1.2569
-days left 16-30,180.0,12.0,0.3278,0.7667,0.344,0.0998,1.438
-days left 31-60,360.0,12.0,0.5472,0.8278,0.4155,0.1233,1.9818
-days left 61-91,363.0,12.0,0.6722,0.9146,0.5417,0.1855,3.4846
-19 days left (as now),12.0,12.0,0.25,0.8333,0.3576,0.0957,1.3604
+subset,n,quarters,in_50,in_80,mean_pit,median_abs_log_err,median_p90_over_p10,version
+all as-of dates,1095.0,12.0,0.6813,0.8813,0.5432,0.099,2.0169,"headline: no window bias, no inflation"
+before the disclosure,423.0,12.0,0.7352,0.9291,0.5463,0.1676,3.3754,"headline: no window bias, no inflation"
+after the disclosure,672.0,12.0,0.6473,0.8512,0.5412,0.0737,1.54,"headline: no window bias, no inflation"
+days left 0 (quarter over),12.0,12.0,0.4167,0.8333,0.6563,0.069,1.2565,"headline: no window bias, no inflation"
+days left 1-15,180.0,12.0,0.6222,0.8056,0.6025,0.0509,1.2904,"headline: no window bias, no inflation"
+days left 16-30,180.0,12.0,0.6778,0.7833,0.5059,0.0493,1.4569,"headline: no window bias, no inflation"
+days left 31-60,360.0,12.0,0.6694,0.9361,0.4957,0.1069,2.0353,"headline: no window bias, no inflation"
+days left 61-91,363.0,12.0,0.7328,0.9146,0.5756,0.1791,3.4856,"headline: no window bias, no inflation"
+19 days left (as now),12.0,12.0,0.75,0.75,0.5321,0.0438,1.3812,"headline: no window bias, no inflation"
+all as-of dates,1095.0,12.0,0.6457,0.8539,0.543,0.0999,1.8151,"no window bias, point-in-time inflation k"
+before the disclosure,423.0,12.0,0.695,0.9007,0.5457,0.1703,2.9068,"no window bias, point-in-time inflation k"
+after the disclosure,672.0,12.0,0.6146,0.8244,0.5414,0.0748,1.4675,"no window bias, point-in-time inflation k"
+days left 0 (quarter over),12.0,12.0,0.4167,0.8333,0.6564,0.0679,1.258,"no window bias, point-in-time inflation k"
+days left 1-15,180.0,12.0,0.6111,0.8056,0.6067,0.0526,1.2751,"no window bias, point-in-time inflation k"
+days left 16-30,180.0,12.0,0.65,0.7722,0.5034,0.0494,1.4097,"no window bias, point-in-time inflation k"
+days left 31-60,360.0,12.0,0.6306,0.8667,0.4936,0.1088,1.8234,"no window bias, point-in-time inflation k"
+days left 61-91,363.0,12.0,0.6832,0.9063,0.5765,0.1796,2.9589,"no window bias, point-in-time inflation k"
+19 days left (as now),12.0,12.0,0.75,0.75,0.5323,0.0463,1.3451,"no window bias, point-in-time inflation k"
+all as-of dates,1095.0,12.0,0.5151,0.842,0.4407,0.1173,1.9713,"previous: window bias, BMA weights"
+before the disclosure,423.0,12.0,0.6785,0.9054,0.5118,0.1787,3.3686,"previous: window bias, BMA weights"
+after the disclosure,672.0,12.0,0.4122,0.8021,0.3959,0.0976,1.5281,"previous: window bias, BMA weights"
+days left 0 (quarter over),12.0,12.0,0.3333,0.75,0.4249,0.0731,1.2181,"previous: window bias, BMA weights"
+days left 1-15,180.0,12.0,0.3333,0.8056,0.3849,0.0819,1.2569,"previous: window bias, BMA weights"
+days left 16-30,180.0,12.0,0.3278,0.7667,0.344,0.0998,1.438,"previous: window bias, BMA weights"
+days left 31-60,360.0,12.0,0.5472,0.8278,0.4155,0.1233,1.9818,"previous: window bias, BMA weights"
+days left 61-91,363.0,12.0,0.6722,0.9146,0.5417,0.1855,3.4846,"previous: window bias, BMA weights"
+19 days left (as now),12.0,12.0,0.25,0.8333,0.3576,0.0957,1.3604,"previous: window bias, BMA weights"

@@ -13,12 +13,17 @@ the trailing year), one analog per simulated path (block = the whole remaining h
                     last 21 days, BTC 7-day return <= -10% since): past crash spikes at the same lag after their crossing
                     (or after their peak, once the 7-day ratio has fallen 15% below its running max), scaled by the
                     pre-spike baseline, times a seasonal factor for the same calendar window drawn from past years.
-Models are averaged with pseudo-BMA+ weights (Yao et al. 2018: Bayesian-bootstrap-stabilized weights from summed
-out-of-sample log predictive densities). The evaluation set is point-in-time:
+Headline weights are fixed: A alone without an active spike; A and C 50/50 during one. B is excluded: its pool of a few
+past seasons gives intervals that are too narrow and missed badly in the score backtest. As a sensitivity, models can
+instead be averaged with pseudo-BMA+ weights (Yao et al. 2018: Bayesian-bootstrap-stabilized weights from summed
+out-of-sample log predictive densities; mode="bma"). The evaluation set is point-in-time:
   no active spike  past quarters at the same number of days left in the quarter (A, B)
   active spike     past crash spikes at the same lag and horizon (A, B, C)
 The log score is the density of log(actual rest-of-quarter volume) under a KDE of simulated log volumes, floored at
 1e-6 so one miss cannot set a weight to zero by itself.
+
+Variance inflation: optional factor k on the spread of simulated log rest-of-quarter volume around its median
+(k = 1: none), estimated point-in-time from the backtest (backtest_nowcast.py).
 
 Rate-volume dependence: optional Gaussian copula with correlation rho between the quarter's log rate and log total
 volume (marginals unchanged). Step 4 estimates rho at about zero, so the default is independence.
@@ -234,14 +239,16 @@ class Engine:
         return self.rate_cache[key]
 
     # ---------- nowcast ----------
-    def nowcast(self, quarter, d, n=20000, mode="bma", rho=0.0, seed=1, block=None):
-        """Draws of the quarter's transaction revenue as of d. mode: 'bma' or a single model letter."""
+    def nowcast(self, quarter, d, n=20000, mode="fixed", rho=0.0, seed=1, block=None, infl=1.0):
+        """Draws of the quarter's transaction revenue as of d. mode: 'fixed' (headline), 'bma', or one model letter."""
         qs, qe = quarter_bounds(quarter)
         rng = np.random.default_rng(seed)
         obs = self.v[qs:d].sum()
         H = (qe - d).days
         spike = self.active_spike(d)
-        if mode == "bma":
+        if mode == "fixed":
+            w, n_eval = ({"A": 0.5, "C": 0.5} if spike is not None else {"A": 1.0}), 0
+        elif mode == "bma":
             w, n_eval, _ = self.weights(d, H, spike) if H > 0 else ({"A": 1.0}, 0, None)
         else:
             w, n_eval = {mode: 1.0}, 0
@@ -255,6 +262,10 @@ class Engine:
                 sim = self.simulate_rest(d, qe, "A", rng, k)
             parts.append(sim.sum(axis=1))
         rest = rng.permutation(np.concatenate(parts))
+        if infl != 1.0 and H > 0:
+            lr_ = np.log(rest)
+            m_ = np.median(lr_)
+            rest = np.exp(m_ + infl * (lr_ - m_))
         vol = obs + rest
         r = self.rate_draws(quarter, d, n)[rng.integers(0, n, n)]
         if rho != 0:

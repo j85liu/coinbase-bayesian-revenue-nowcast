@@ -12,7 +12,9 @@ posterior on rho_t after the window is the input to the daily nowcast. State x_t
 Parameters (q, h, s2, b) are estimated by maximum likelihood with weak priors on the window terms (MAP), because
 there are only 12 windows. Fitted jointly, h goes to zero (the quarter-to-quarter moves are all persistent), so h is
 fixed at 0: the level is observed exactly each quarter and the windows are noisy, possibly biased, reads of it.
-The bias b is kept only if it changes the answer; both versions are reported. Parameter uncertainty is carried by
+The bias b (windows running ~4% below the quarter) is significant in sample (likelihood ratio 5.5) but was dropped:
+the point-in-time nowcast backtest (Step 7) showed it pushed late-quarter nowcasts high. Default: b = 0; the
+with-bias fit and its out-of-sample record are still reported. Parameter uncertainty is carried by
 drawing (q, s, b) from the Laplace approximation to their posterior; the rate posterior is the resulting mixture.
 
 Out-of-sample comparison, 2023Q1 onward, parameters re-estimated each quarter on data available at the time:
@@ -92,7 +94,7 @@ def kfilter(rho, win, q, h, s2, b, keep=None):
     return pd.DataFrame(rows), ll
 
 
-def fit(rho, win, keep=None, use_bias=True):
+def fit(rho, win, keep=None, use_bias=False):
     n_win = int(((~np.isnan(win)) & (keep[1] if keep is not None else True)).sum())
 
     def nll(th):
@@ -149,7 +151,7 @@ def run_filter(q, p):
     return pd.concat([q[["quarter"]], st], axis=1)
 
 
-def backtest(q, start="2023Q1", use_bias=True):
+def backtest(q, start="2023Q1", use_bias=False):
     rows = []
     for t in q.index[q["quarter"] >= start]:
         if np.isnan(q.loc[t, "rho"]):
@@ -307,4 +309,5 @@ if __name__ == "__main__":
         finish(q, fit(q["rho"].values, q["window"].values), pd.read_csv(ROOT / "data" / "rate_backtest.csv"))
     else:
         q, p_b, p_0, bt_b, bt_0 = main()
-        finish(q, p_b, bt_b)
+        finish(q, p_0, bt_0)
+        bt_b.round(4).to_csv(ROOT / "data" / "rate_backtest_with_bias.csv", index=False)

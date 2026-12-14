@@ -19,6 +19,8 @@ data/*
 !data/fy2027_btc_regimes.csv
 !data/backtest_nowcast.csv
 !data/backtest_calibration.csv
+!data/backtest_inflation.csv
+!data/rate_backtest_with_bias.csv
 
 .venv/
 __pycache__/

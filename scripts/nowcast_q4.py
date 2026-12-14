@@ -3,9 +3,9 @@
   revenue = rate (Step 3 posterior draws) x (exchange volume observed to date + simulated rest of quarter)
 
 For each as-of date from Oct 1 the engine uses only information public on that date: the rate posterior updates on
-Oct 29 (Q3 results and the Oct 1-25 window); rest-of-quarter volume is a pseudo-BMA+ average of the analog models
-A (unconditional), B (same season) and, while a crash-driven spike is active (from Dec 4), C (post-crash analogs x
-seasonal), weighted by out-of-sample log scores at comparable dates.
+Oct 29 (Q3 results and the Oct 1-25 window); rest-of-quarter volume comes from analog model A (unconditional) and,
+while a crash-driven spike is active (from Dec 4), A and C (post-crash analogs x seasonal) 50/50. B (same season) is
+excluded; score-weighted (pseudo-BMA+) averaging is reported as a sensitivity.
 
 Also: rate-volume dependence check (quarterly surprises and inside disclosure windows), and as-of-date sensitivities:
 each model alone, C with 7-day blocks, and a rate-volume correlation of +/-0.2.
@@ -71,7 +71,7 @@ def fig8(t):
     first = t.iloc[0]
     ax.annotate("P10-P90", (x.iloc[2], t["rev_p90"].iloc[2] / 1e6), xytext=(0, 4), textcoords="offset points", fontsize=7.5, color=INK2)
     ax.annotate("P25-P75", (x.iloc[2], t["rev_p75"].iloc[2] / 1e6), xytext=(0, 4), textcoords="offset points", fontsize=7.5, color=INK2)
-    for dte, lab in [(ANCHOR, "Oct 29: Q3 results and\n~$165M Oct 1-25 disclosure"), (CROSS, "Dec 4: crash-driven volume spike\n(7-day volume 1.65x baseline);\npost-crash analogs (C) enter\nthe model average")]:
+    for dte, lab in [(ANCHOR, "Oct 29: Q3 results and\n~$165M Oct 1-25 disclosure"), (CROSS, "Dec 4: crash-driven volume spike\n(7-day volume 1.65x baseline);\npost-crash analogs (C) enter\nat 50%")]:
         for a in axs:
             a.axvline(dte, color=INK2, lw=0.8, ls="--")
         ax.annotate(lab, (dte, 1), xycoords=("data", "axes fraction"), xytext=(-4, -4),
@@ -91,8 +91,8 @@ def fig8(t):
                 textcoords="offset points", fontsize=8, color=INK, va="top")
     ax.set_title("Share of the variance of log revenue: rate vs rest-of-quarter volume (%)")
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
-    fig.text(0.01, 0.005, NOTE + "\nRate draws from Step 3; rest-of-quarter volume: model average of resampled historical "
-             "analogs, weighted by out-of-sample log scores.", fontsize=7, color=INK2)
+    fig.text(0.01, 0.005, NOTE + "\nRate draws from Step 3; rest-of-quarter volume resampled from historical analogs "
+             "(unconditional; 50/50 with post-crash analogs while a spike is active).", fontsize=7, color=INK2)
     fig.tight_layout(rect=(0, 0.035, 1, 1))
     fig.savefig(FIG / "fig8_nowcast_q4.png")
 
@@ -106,7 +106,7 @@ def fig9(v, d, alts, sims):
     s = sims / 1e9
     ax.fill_between(days, np.percentile(s, 10, axis=0), np.percentile(s, 90, axis=0), color=ORANGE, alpha=0.2, lw=0, step="mid")
     ax.plot(days, np.median(s, axis=0), color=ORANGE, lw=2, drawstyle="steps-mid")
-    ax.annotate("simulated (model average): median and P10-P90 by day", (days[2], np.percentile(s, 90, axis=0)[2]), xytext=(0, 18),
+    ax.annotate("simulated (A and C 50/50): median and P10-P90 by day", (days[2], np.percentile(s, 90, axis=0)[2]), xytext=(0, 18),
                 textcoords="offset points", fontsize=7.5, color=INK, arrowprops=dict(arrowstyle="-", color=INK2, lw=0.7))
     ax.annotate("observed", (hist.index[0], hist.values[0]), xytext=(0, 4), textcoords="offset points", fontsize=7.5,
                 color=INK, ha="left")
@@ -116,7 +116,7 @@ def fig9(v, d, alts, sims):
     ax = axs[1]
     y = np.arange(len(alts))[::-1]
     for yi, (_, r) in zip(y, alts.iterrows()):
-        c = ORANGE if r["label"].startswith("Model average") else BLUE
+        c = ORANGE if r["label"].startswith("Headline") else BLUE
         ax.plot([r["vol_rest_p10"] / 1e9, r["vol_rest_p90"] / 1e9], [yi, yi], color=c, lw=2.5, solid_capstyle="round")
         ax.plot([r["vol_rest_p50"] / 1e9], [yi], "o", color=c, ms=7, mec="white", mew=1.2)
         ax.annotate(f"Q4 txn rev P50 ${r['rev_p50'] / 1e6:.0f}M", (r["vol_rest_p90"] / 1e9, yi), xytext=(8, 0),
@@ -160,18 +160,18 @@ def main():
     e.save_cache()
 
     alts = []
-    specs = [("bma", 0.0, None, "Model average (headline)"), ("A", 0.0, None, "A  unconditional analogs"),
+    specs = [("fixed", 0.0, None, "Headline: A and C 50/50"), ("bma", 0.0, None, "Score-weighted average (sensitivity)"), ("A", 0.0, None, "A  unconditional analogs"),
              ("B", 0.0, None, "B  same season, past years"), ("C", 0.0, None, "C  post-crash spike x seasonal"),
              ("C", 0.0, 7, "C  with 7-day blocks mixed across analogs"),
-             ("bma", 0.2, None, "Model average, rate-volume corr +0.2"), ("bma", -0.2, None, "Model average, rate-volume corr -0.2")]
+             ("fixed", 0.2, None, "Headline, rate-volume corr +0.2"), ("fixed", -0.2, None, "Headline, rate-volume corr -0.2")]
     for mode, rho, blk, lab in specs:
         info, draws = e.nowcast(QUARTER, last, n=N, mode=mode, rho=rho, block=blk, seed=7)
         row = summarize(info, draws)
-        if lab.startswith("Model average (headline)"):
-            lab += f": weights A {row['w_A']:.2f}, B {row['w_B']:.2f}, C {row['w_C']:.2f}"
+        if mode == "bma" and rho == 0:
+            lab += f": A {row['w_A']:.2f}, B {row['w_B']:.2f}, C {row['w_C']:.2f}"
         row.update(label=lab, mode=mode, rho=rho, block_days=blk or (Q_END - last).days)
         alts.append(row)
-        if lab.startswith("Model average (headline)"):
+        if lab.startswith("Headline"):
             CACHE.mkdir(parents=True, exist_ok=True)
             np.save(CACHE / "q4_2026_txn_draws.npy", draws["rev"])
             np.save(CACHE / "q4_2026_exch_volume_draws.npy", draws["vol"])
@@ -182,7 +182,7 @@ def main():
     w = {m: head[f"w_{m}"] for m in "ABC" if head[f"w_{m}"] > 0}
     sims = mixture_daily(e, last, w, e.active_spike(last))
     fig8(t)
-    fig9(e.v, last, alts.iloc[:5], sims)
+    fig9(e.v, last, alts.iloc[:6], sims)
 
     show = t.copy()
     for c in [c for c in show.columns if c.startswith(("vol", "rev"))]:
@@ -198,7 +198,7 @@ def main():
     print(a[["label", "w_A", "w_B", "w_C", "vol_rest_p10", "vol_rest_p50", "vol_rest_p90", "rev_p10", "rev_p50", "rev_p90",
              "share_var_rate"]].round(2).to_string(index=False))
     w_last, n_eval, lpd = e.weights(last, (Q_END - last).days, e.active_spike(last))
-    print(f"\nweights at {last.date()}: {dict((k, round(v, 3)) for k, v in w_last.items())} from {n_eval} past crash spikes;"
+    print(f"\nscore-weighted (sensitivity) weights at {last.date()}: {dict((k, round(v, 3)) for k, v in w_last.items())} from {n_eval} past crash spikes;"
           f" summed log scores A/B/C: {lpd.sum(axis=0).round(2)}")
 
 

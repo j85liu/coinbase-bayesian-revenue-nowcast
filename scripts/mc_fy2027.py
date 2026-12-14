@@ -6,9 +6,10 @@ ss_check.py; other lines from Q3'26 actuals.
 Per quarter of 2027
   exchange volume   block bootstrap of historical quarterly log changes, 2021Q2-2026Q3 (the period with reported revenue;
                     2019-21 changes, from a base a fifth of today's, give 10-15x year paths and are shown only as a
-                    sensitivity): one block = four consecutive quarters (a year path), starting after a quarter in the
-                    same volatility regime as now. Regime: BTC 30-day realized volatility at quarter end above/below
-                    its median over the window (now: high).
+                    sensitivity): one block = four consecutive quarters (a year path), drawn unconditionally (19
+                    paths). Sensitivities restrict the paths to a volatility regime (BTC 30-day realized volatility at
+                    the preceding quarter end above/below its median; now high, ~10 overlapping paths) or to a BTC
+                    price regime.
   rate              random walk in log bps from the Q4'26 posterior, step variance drawn from the Step 3 parameter
                     posterior. Independent of volume (Step 4 found no meaningful rate-volume correlation).
   USDC supply       block bootstrap (four consecutive quarters) of quarterly log changes, 2023Q1-2026Q3 (the mature
@@ -128,7 +129,7 @@ def simulate(L, q, start, rng, regime="high", btc=None, vol_start=None):
 
 
 LAYERS = [("start", "Q4'26 starting uncertainty (volume, rate)"), ("volume", "exchange volume: year-path bootstrap"),
-          ("regime", "condition volume on volatility regime"), ("rate", "rate random walk"),
+          ("rate", "rate random walk"),
           ("usdc", "USDC supply growth bootstrap"), ("ff", "fed funds +/-50 bp"),
           ("share", "stablecoin share random walk"), ("others", "other S&S lines and other revenue random walks")]
 
@@ -190,7 +191,7 @@ def figure(q, full, layers, regimes):
     ax.grid(axis="y", visible=False)
     ax.set_xlim(regimes["p10_busd"].min() * 0.9, regimes["p90_busd"].max() * 1.5)
     ax.set_ylim(-0.6, len(regimes) - 0.4)
-    ax.set_title("FY2027 total revenue ($B): sensitivity to the regime of the historical year path")
+    ax.set_title("FY2027 total revenue ($B): sensitivity to the regime of the historical year paths")
     fig.text(0.01, 0.005, NOTE + "\nSimulated: block bootstrap of past quarterly changes; see scripts/mc_fy2027.py.",
              fontsize=7, color=INK2)
     fig.tight_layout(rect=(0, 0.025, 1, 1))
@@ -227,7 +228,6 @@ def main():
         print(f"  volume year paths, regime {reg}: n={len(b)}, median cumulative log change {np.median(b.sum(axis=1)):+.2f}")
 
     rows, L = [], set()
-    deterministic = simulate(set(), q, start, np.random.default_rng(1), regime_now)
     for key, lab in [("none", "all inputs at Q4'26 medians, flat")] + LAYERS:
         if key != "none":
             L = L | {key}
@@ -254,16 +254,17 @@ def main():
 
     reg_rows = []
     allL = {k for k, _ in LAYERS}
-    for scen, reg, btc, vs in [(f"headline (vol regime {regime_now})", regime_now, None, None),
-                               ("vol regime low", "low" if regime_now == "high" else "high", None, None),
+    for scen, reg, btc, vs in [("headline (unconditional)", None, None, None),
                                ("BTC bear year (< -30%)", None, "bear", None), ("BTC flat year", None, "flat", None),
                                ("BTC bull year (> +30%)", None, "bull", None),
-                               ("volume history from 2019Q3", regime_now, None, "2019Q3")]:
-        L2 = allL if reg is not None else allL - {"regime"}
+                               (f"volatility regime high (as now)", "high", None, None),
+                               ("volatility regime low", "low", None, None),
+                               ("volume history from 2019Q3", None, None, "2019Q3")]:
+        L2 = allL | {"regime"} if reg is not None else allL
         b, _, _ = volume_blocks(q, reg if reg is not None else None, btc, vs)
         if len(b) == 0:
             continue
-        res = simulate(L2, q, start, np.random.default_rng(2), reg if reg is not None else regime_now, btc, vs)
+        res = simulate(L2, q, start, np.random.default_rng(2), reg, btc, vs)
         lo, mid, hi = pct(res["total"].sum(axis=1) / 1e9)
         reg_rows.append(dict(scenario=scen, n_paths=len(b), p10_busd=lo, p50_busd=mid, p90_busd=hi,
                              txn_p50_busd=np.median(res["txn"].sum(axis=1)) / 1e9))

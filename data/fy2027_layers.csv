@@ -1,10 +1,9 @@
 layer,layer_label,p10_busd,p50_busd,p90_busd,width_busd,d_p50_busd,d_width_busd
-none,"all inputs at Q4'26 medians, flat",5.7652,5.7652,5.7652,0.0,,
-start,"Q4'26 starting uncertainty (volume, rate)",5.3174,5.7813,6.4861,1.1687,0.016,1.1687
-volume,exchange volume: year-path bootstrap,4.338,5.4745,9.316,4.978,-0.3068,3.8093
-regime,condition volume on volatility regime,4.065,5.0543,6.3355,2.2705,-0.4202,-2.7075
-rate,rate random walk,4.0045,5.0552,6.671,2.6665,0.0009,0.3961
-usdc,USDC supply growth bootstrap,4.1734,5.3758,7.0577,2.8842,0.3207,0.2177
-ff,fed funds +/-50 bp,4.1614,5.3779,7.0603,2.8989,0.0021,0.0146
-share,stablecoin share random walk,4.1445,5.3978,7.0978,2.9533,0.0199,0.0544
-others,other S&S lines and other revenue random walks,4.1958,5.4963,7.2441,3.0483,0.0986,0.0951
+none,"all inputs at Q4'26 medians, flat",5.6768,5.6768,5.6768,0.0,,
+start,"Q4'26 starting uncertainty (volume, rate)",5.2753,5.6878,6.304,1.0288,0.0111,1.0288
+volume,exchange volume: year-path bootstrap,4.3012,5.371,9.1022,4.8011,-0.3168,3.7723
+rate,rate random walk,4.1705,5.4152,9.4984,5.3279,0.0442,0.5268
+usdc,USDC supply growth bootstrap,4.3233,5.7754,9.7946,5.4713,0.3602,0.1434
+ff,fed funds +/-50 bp,4.3185,5.7749,9.7941,5.4756,-0.0004,0.0043
+share,stablecoin share random walk,4.2952,5.8027,9.8182,5.523,0.0278,0.0474
+others,other S&S lines and other revenue random walks,4.346,5.9268,9.9297,5.5837,0.1241,0.0607
