@@ -29,12 +29,15 @@ total = pd.read_csv(D / "q4_2026_total.csv").set_index("line")
 fy = pd.read_csv(D / "fy2027_mc.csv")
 last = daily.iloc[-1]
 fyt = fy[(fy["line"] == "total") & (fy["period"] == "FY2027")].iloc[0]
-t = total.loc["Total revenue"]
+t, tx = total.loc["Total revenue"], total.loc["Transaction revenue"]
+q3 = pd.read_csv(D / "quarterly_mapping.csv").set_index("quarter").loc["2026Q3", "total_revenue"] / 1e6
 display(Markdown(
-    f"**As of {last['as_of']}: Q4'26 transaction revenue P50 \\\\${last['rev_p50']/1e6:,.0f}M "
-    f"(80% interval \\\\${last['rev_p10']/1e6:,.0f}-{last['rev_p90']/1e6:,.0f}M); total revenue P50 \\\\${t['p50_musd']:,.0f}M "
-    f"(\\\\${t['p10_musd']:,.0f}-{t['p90_musd']:,.0f}M); FY2027 total revenue P50 \\\\${fyt['p50_musd']/1e3:,.1f}B "
-    f"(\\\\${fyt['p10_musd']/1e3:,.1f}-{fyt['p90_musd']/1e3:,.1f}B).**"))"""),
+    f"**As of {last['as_of']}: Q4'26 total revenue P50 \\\\${t['p50_musd']:,.0f}M (80% range \\\\${t['p10_musd']:,.0f}-"
+    f"{t['p90_musd']:,.0f}M), {t['p50_musd'] / q3 - 1:+.0%} vs Q3'26 (\\\\${q3:,.0f}M), driven by higher exchange volume "
+    f"(P50 \\\\${last['vol_q_p50']/1e9:,.0f}B) and a rate of {last['rate_p50']:.1f} bps.**"))
+display(Markdown(
+    f"Q4'26 transaction revenue P50 \\\\${tx['p50_musd']:,.0f}M (80% range \\\\${tx['p10_musd']:,.0f}-{tx['p90_musd']:,.0f}M); "
+    f"FY2027 total revenue P50 \\\\${fyt['p50_musd']/1e3:,.1f}B (\\\\${fyt['p10_musd']/1e3:,.1f}-{fyt['p90_musd']/1e3:,.1f}B)."))"""),
     md("## How the Q4'26 estimate narrowed through the quarter\n\n"
        "Each day the nowcast is recomputed with only the information public that day. The Oct 29 disclosure (Q3 results "
        "and about \\$165M of transaction revenue for Oct 1-25) pins down the rate; after that the range narrows as the "
@@ -55,8 +58,9 @@ total.round(0)"""),
        "**2. Mapping** (Step 2). Transaction revenue tracks Coinbase Exchange USD volume closely; the ratio (bps) moves "
        "slowly. Stablecoin revenue tracks USDC supply x fed funds x a share of about 45%.\n\n"
        "**3. Rate** (Step 3). Transaction revenue / exchange volume (log bps) is a random-walk level observed exactly each "
-       "quarter and noisily, with a small downward bias, in each partial-quarter disclosure window. Kalman filter; "
-       "parameters by MAP; parameter uncertainty carried by Laplace draws."),
+       "quarter and noisily in each partial-quarter disclosure window. Kalman filter; parameters by MAP; parameter "
+       "uncertainty carried by Laplace draws. A bias term for the windows (they run about 4% below the quarter) was "
+       "significant in sample but did not hold up in the point-in-time backtest (see Validation), so it was removed."),
     code("""display(Image(F / "fig7_rate_state.png"))
 bt = pd.read_csv(D / "rate_backtest.csv")
 rows = []
@@ -68,13 +72,15 @@ pd.DataFrame(rows).round(3)"""),
     md("**4. Remaining volume** (Step 4). Rest-of-quarter exchange volume is resampled from past volume paths "
        "(day-of-week adjusted, whole-horizon blocks): A from any past start date, B from the same season in past years, "
        "and C, while a crash-driven spike is active, from past crash spikes at the same stage times a seasonal factor. "
-       "The models are averaged with weights from out-of-sample log predictive scores at comparable dates. Revenue = "
+       "Headline: A alone, or A and C 50/50 during a spike. B is excluded (too narrow; it missed badly in the score "
+       "backtest). Score-weighted averaging is shown as a sensitivity. Revenue = "
        "rate draws x (observed + simulated volume). Rate and volume surprises are uncorrelated in the data, so they are "
        "drawn independently."),
     code("""display(Image(F / "fig9_remaining_volume.png"))
 alt = pd.read_csv(D / "remaining_volume_alternatives.csv")
-a = alt[["label", "w_A", "w_B", "w_C", "vol_rest_p50", "rev_p10", "rev_p50", "rev_p90"]].copy()
+a = alt[["label", "vol_rest_p50", "rev_p10", "rev_p50", "rev_p90"]].copy()
 a["vol_rest_p50"] /= 1e9; a[["rev_p10", "rev_p50", "rev_p90"]] /= 1e6
+pd.set_option("display.max_colwidth", 80)
 display(a.round(2))
 pd.read_csv(D / "rate_volume_dependence.csv").round(3)"""),
     md("**5. Subscription & services** (Step 5 check). USDC x fed funds x share for stablecoin revenue, random walks for "
@@ -82,8 +88,9 @@ pd.read_csv(D / "rate_volume_dependence.csv").round(3)"""),
     code("""display(Image(F / "fig10_ss_check.png"))
 pd.read_csv(D / "ss_check_q4_2026.csv").round(2)"""),
     md("**6. FY2027** (Step 6). Quarterly Monte Carlo: exchange volume by block bootstrap of year paths of past quarterly "
-       "changes (conditioned on the volatility regime), rate random walk, USDC growth bootstrap, fed funds flat with a "
-       "+/-50 bp band, other lines as random walks. Layers are added one at a time to show what moves the answer."),
+       "changes (2021Q2 onward, unconditional), rate random walk, USDC growth bootstrap, fed funds flat with a "
+       "+/-50 bp band, other lines as random walks. Layers are added one at a time to show what moves the answer. "
+       "Regime rows are sensitivities resting on 5-10 overlapping year paths; the high-volatility row is mostly 2022."),
     code("""display(Image(F / "fig12_fy2027.png"))
 display(pd.read_csv(D / "fy2027_layers.csv")[["layer_label", "p10_busd", "p50_busd", "p90_busd", "d_p50_busd", "d_width_busd"]].round(2))
 pd.read_csv(D / "fy2027_btc_regimes.csv").round(2)"""),
@@ -92,10 +99,23 @@ pd.read_csv(D / "fy2027_btc_regimes.csv").round(2)"""),
        "A calibrated model has a flat PIT histogram and covers the actual 50% / 80% of the time. As-of dates within a "
        "quarter are strongly dependent: the effective sample is close to 12 quarters."),
     code("""display(Image(F / "fig13_backtest.png"))
-pd.read_csv(D / "backtest_calibration.csv").round(3)"""),
+cal = pd.read_csv(D / "backtest_calibration.csv")
+display(cal[cal["version"].str.startswith("headline")].drop(columns="version").round(3))
+bn = pd.read_csv(D / "backtest_nowcast.csv")
+display(Markdown("Variance-inflation factor estimated point-in-time (not applied):"))
+pd.read_csv(D / "backtest_inflation.csv")"""),
+    md("**The dropped window-bias correction.** It was significant in sample (likelihood ratio 5.5), but in the point-in-time "
+       "backtest it pushed late-quarter nowcasts high. The comparison below is the same backtest with and without it "
+       "(the previous version also used score-weighted model weights, which on their own change little)."),
+    code("""keep = ["all as-of dates", "after the disclosure", "days left 16-30", "days left 1-15", "days left 0 (quarter over)",
+        "19 days left (as now)"]
+cmp = cal[cal["subset"].isin(keep) & ~cal["version"].str.contains("inflation k")]
+cmp.pivot(index="subset", columns="version", values=["in_50", "in_80", "mean_pit"]).loc[keep].round(2)"""),
     md("## Limitations\n\n"
-       "- **Small samples.** 23 quarters of revenue, 12 disclosure windows, 5-6 past crash spikes. Model weights in the "
-       "post-spike state rest on 5 episodes and move day to day.\n"
+       "- **Small samples.** 23 quarters of revenue, 12 disclosure windows, 6 past crash spikes; the A/C split during a "
+       "spike is a fixed 50/50 because score-based weights rest on 5 episodes.\n"
+       "- **The rate has leaned low.** Out of sample, actual rates have come in about 5% above the forecast on average; "
+       "late in the quarter this has been offset by remaining volume leaning high.\n"
        "- **The rate is a reduced form.** Transaction revenue per dollar of Coinbase Exchange volume stands in for a mix "
        "of consumer, institutional, derivatives and prediction-market revenue that the exchange tape does not see. A shift "
        "in mix moves the rate without warning; the random walk only catches it after the fact.\n"
