@@ -264,7 +264,7 @@ def main():
         b, _, _ = volume_blocks(q, reg if reg is not None else None, btc, vs)
         if len(b) == 0:
             continue
-        res = simulate(L2, q, start, np.random.default_rng(2), reg, btc, vs)
+        res = simulate(L2, q, start, np.random.default_rng(1), reg, btc, vs)
         lo, mid, hi = pct(res["total"].sum(axis=1) / 1e9)
         reg_rows.append(dict(scenario=scen, n_paths=len(b), p10_busd=lo, p50_busd=mid, p90_busd=hi,
                              txn_p50_busd=np.median(res["txn"].sum(axis=1)) / 1e9))

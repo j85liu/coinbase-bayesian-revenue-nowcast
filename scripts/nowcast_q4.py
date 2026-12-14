@@ -171,7 +171,7 @@ def main():
             lab += f": A {row['w_A']:.2f}, B {row['w_B']:.2f}, C {row['w_C']:.2f}"
         row.update(label=lab, mode=mode, rho=rho, block_days=blk or (Q_END - last).days)
         alts.append(row)
-        if lab.startswith("Headline"):
+        if mode == "fixed" and rho == 0 and blk is None:
             CACHE.mkdir(parents=True, exist_ok=True)
             np.save(CACHE / "q4_2026_txn_draws.npy", draws["rev"])
             np.save(CACHE / "q4_2026_exch_volume_draws.npy", draws["vol"])

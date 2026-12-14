@@ -1,8 +1,8 @@
 scenario,n_paths,p10_busd,p50_busd,p90_busd,txn_p50_busd
-headline (unconditional),19,4.3654,5.8966,9.8946,2.7939
-BTC bear year (< -30%),6,3.9797,5.2192,6.7084,2.1703
-BTC flat year,5,4.3004,5.3846,7.0421,2.2946
-BTC bull year (> +30%),8,5.2386,7.7585,11.842,4.7447
-volatility regime high (as now),10,4.1477,5.4218,7.1038,2.3752
-volatility regime low,9,4.7789,7.1617,11.5454,4.1369
-volume history from 2019Q3,26,4.5296,6.4738,18.3498,3.3456
+headline (unconditional),19,4.3426,5.9261,9.9476,2.8307
+BTC bear year (< -30%),6,3.9613,5.2033,6.7278,2.1803
+BTC flat year,5,4.2878,5.3815,7.0726,2.2966
+BTC bull year (> +30%),8,5.2606,7.7561,11.9022,4.7498
+volatility regime high (as now),10,4.1327,5.4183,7.1226,2.3808
+volatility regime low,9,4.7714,7.1216,11.5236,4.118
+volume history from 2019Q3,26,4.5094,6.4712,18.6341,3.357

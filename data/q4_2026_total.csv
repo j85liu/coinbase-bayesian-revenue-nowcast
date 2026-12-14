@@ -1,6 +1,6 @@
 line,p10_musd,p25_musd,p50_musd,p75_musd,p90_musd
-Transaction revenue,669.5,713.3,772.7,847.4,926.7
+Transaction revenue,657.8,705.0,770.3,856.7,946.0
 Subscription & services,558.4,578.0,600.6,624.4,645.9
 Other revenue,43.7,48.8,55.1,62.2,69.3
-Total revenue,1316.9,1367.9,1432.6,1509.1,1592.4
-"Total revenue, other revenue with drift (sensitivity)",1309.1,1359.9,1424.5,1500.7,1584.3
+Total revenue,1306.4,1360.2,1430.2,1517.4,1610.1
+"Total revenue, other revenue with drift (sensitivity)",1298.7,1351.7,1421.6,1509.4,1602.1
