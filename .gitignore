@@ -14,6 +14,9 @@ data/*
 !data/ss_check_q4_2026.csv
 !data/rate_volume_dependence.csv
 !data/q4_2026_total.csv
+!data/fy2027_mc.csv
+!data/fy2027_layers.csv
+!data/fy2027_btc_regimes.csv
 
 .venv/
 __pycache__/
