@@ -9,6 +9,8 @@ data/*
 !data/partial_quarter_check.csv
 !data/rate_state.csv
 !data/rate_backtest.csv
+!data/nowcast_q4_2026_daily.csv
+!data/remaining_volume_alternatives.csv
 
 .venv/
 __pycache__/

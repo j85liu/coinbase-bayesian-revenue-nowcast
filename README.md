@@ -13,7 +13,8 @@ simulated rather than assumed away.
 - [x] Step 1: reported KPIs and disclosures from SEC filings (`data/reported_kpis.csv`, `data/disclosures.csv`)
 - [x] Step 2: EDA and mappings (`reports/figures/`), including the post-spike volume decay analysis
 - [x] Step 3: latent transaction-revenue rate on exchange volume (Kalman filter on quarters and partial-quarter windows), with an out-of-sample comparison against simple rules (`scripts/kalman_rate.py`)
-- [ ] Steps 4-8: daily nowcast, stablecoin model, Monte Carlo, backtest, notebook
+- [x] Step 4: daily nowcast of Q4'26 transaction revenue: rate posterior x (observed + resampled rest-of-quarter exchange volume), by as-of date (`scripts/nowcast_q4.py`)
+- [ ] Steps 5-8: stablecoin model, Monte Carlo, backtest, notebook
 
 ## Reproduce
 
