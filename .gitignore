@@ -12,6 +12,7 @@ data/*
 !data/nowcast_q4_2026_daily.csv
 !data/remaining_volume_alternatives.csv
 !data/ss_check_q4_2026.csv
+!data/rate_volume_dependence.csv
 
 .venv/
 __pycache__/
