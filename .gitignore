@@ -21,6 +21,10 @@ data/*
 !data/backtest_calibration.csv
 !data/backtest_inflation.csv
 !data/rate_backtest_with_bias.csv
+!data/consumer_volume_q4_2026.csv
+!data/consumer_volume_model_test.csv
+!data/consumer_volume_backtest.csv
+!data/consumer_volume_backtest_summary.csv
 
 .venv/
 __pycache__/

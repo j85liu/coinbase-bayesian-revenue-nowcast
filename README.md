@@ -21,8 +21,10 @@ revenue rate; since then the range has narrowed as more of the quarter's trading
 | Subscription & services | 558 | 601 | 646 | 570 |
 | Other revenue | 44 | 55 | 69 | 55 |
 | **Total revenue** | **1,306** | **1,430** | **1,610** | **1,216** |
+| Consumer spot trading volume, $ billions | 24.6 | 30.6 | 39.7 | 23.4 |
 
-P10 and P90 bound the 80% range. With a consensus figure of your own, `python scripts/q4_total.py --consensus <USD millions>`
+P10 and P90 bound the 80% range. Consumer spot volume P50 is +31% on Q3'26 (80% range +5% to +70%); see
+[Consumer spot volume](#consumer-spot-volume). With a consensus figure of your own, `python scripts/q4_total.py --consensus <USD millions>`
 prints the probability that total revenue beats it. The repo stores no consensus.
 
 ## How it works
@@ -90,6 +92,51 @@ factor came out below 1, so the data would narrow the ranges rather than widen t
 
 ![Backtest calibration](reports/figures/fig13_backtest.png)
 
+## Consumer spot volume
+
+Coinbase reports consumer spot trading volume each quarter ($23.4 billion in Q3'26). The model estimates it as a share
+of Coinbase Exchange volume:
+
+- **Consumer volume = share × exchange volume.** The share (about 0.18–0.20 recently, 0.38 in early 2021) is treated
+  like the revenue rate: a hidden level that drifts from quarter to quarter, plus quarter-specific noise, with both
+  noise sizes estimated from the 2021–2026 history.
+- **One covariate earned its place.** Tested point-in-time on 2023–2026 quarters, the share rises when exchange volume
+  rises against the previous quarter: including that change cut the out-of-sample log error from 12.3% to 9.3% (RMSE).
+  Bitcoin's volatility regime made it worse (14.7%) and was left out.
+- **Same volume draws as revenue.** Q4 consumer volume = share × the exchange-volume draws behind the revenue estimate
+  (observed Oct 1–Dec 12 plus the simulated rest of the quarter), so the two estimates move together.
+- **Share P50 0.194** (80% range 0.164–0.229) against 0.184 in Q3'26. Exchange volume is running above Q3's pace, which
+  lifts both the volume and, through the covariate, the share.
+
+Daily backtest on 2023–2026 quarters, using only what was public on each date (15 quarters; error is the log error of the
+P50):
+
+| Method | Median error, 19 days left | Inside 50% range | Inside 80% range | Median error, all dates |
+|---|---|---|---|---|
+| **Model (drifting share)** | **7.9%** | **60%** | **100%** | **14.3%** |
+| Last quarter's share | 9.6% | 40% | 60% | 13.8% |
+| Trailing four-quarter share | 11.3% | 13% | 47% | 16.1% |
+
+Late in the quarter the model is more accurate than either simple ratio, and its ranges are honest-to-wide: across all
+dates with 1–30 days left, 64% of outcomes fell inside the 50% range and 98% inside the 80% range. Early in the quarter
+the error is dominated by unknown volume, and no method does much better than another.
+
+**Check against revenue.** Consumer transaction revenue divided by consumer spot volume implies a Q4 consumer take rate
+of 193 bps (80% range 157–236), the same as Q3'26 (192 bps) and inside its 2021–2026 range of 117–239 bps. No flag.
+The rate on spot volume has risen since Q4'25 partly because consumer revenue now includes prediction markets and
+derivatives, which spot volume does not count.
+
+**Caveats.**
+
+- *Definition change (flagged).* Before Q2'26 Coinbase reported a broader consumer volume (spot plus stablecoin
+  trading, rounded to $1 billion). Those quarters are converted to spot by dividing by 1.064, the average ratio in the
+  three quarters both were reported (1.028, 1.099, 1.065). The factor is drawn with its uncertainty (80% range
+  1.038–1.090) and carried through the model; because the last five quarters are reported on the spot basis, it moves
+  the Q4 estimate by less than $0.1 billion.
+- Only 15 quarters back the backtest, and the share can shift with product launches that the exchange tape does not see.
+
+![Consumer spot volume](reports/figures/fig14_consumer_volume.png)
+
 ## FY2027
 
 FY2027 total revenue: **P50 about $5.9 billion, 80% range $4.3–9.9 billion**. FY2025 was $7.2 billion; 2026 is
@@ -150,6 +197,7 @@ cd scripts
 ../.venv/bin/python nowcast_q4.py         # Step 4: daily Q4 nowcast
 ../.venv/bin/python ss_check.py           # Step 5: subscription & services
 ../.venv/bin/python q4_total.py           # Q4 total (add --consensus <USD millions> if you have one)
+../.venv/bin/python consumer_volume.py     # Q4 consumer spot volume and its backtest
 ../.venv/bin/python mc_fy2027.py          # Step 6: FY2027
 ../.venv/bin/python backtest_nowcast.py   # Step 7: backtest
 ../.venv/bin/python build_notebook.py     # Step 8: notebooks/coinbase_revenue_nowcast.ipynb
