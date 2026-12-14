@@ -17,6 +17,8 @@ data/*
 !data/fy2027_mc.csv
 !data/fy2027_layers.csv
 !data/fy2027_btc_regimes.csv
+!data/backtest_nowcast.csv
+!data/backtest_calibration.csv
 
 .venv/
 __pycache__/

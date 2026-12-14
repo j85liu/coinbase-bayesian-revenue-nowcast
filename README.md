@@ -16,7 +16,8 @@ simulated rather than assumed away.
 - [x] Step 4: daily nowcast of Q4'26 transaction revenue: rate posterior x (observed + resampled rest-of-quarter exchange volume), by as-of date (`scripts/nowcast_q4.py`)
 - [x] Step 5 (simple check): Q4'26 subscription & services revenue (USDC x fed funds x share, other lines by random walk) vs the company outlook (`scripts/ss_check.py`)
 - [x] Step 6: FY2027 Monte Carlo (quarterly; block bootstrap of volume and USDC changes, rate random walk, fed funds band), layer-by-layer attribution and regime sensitivity (`scripts/mc_fy2027.py`)
-- [ ] Steps 7-8: point-in-time backtest and calibration, notebook
+- [x] Step 7: point-in-time backtest of the daily nowcast on the 12 past quarters with disclosures: PIT histogram and 50/80% coverage (`scripts/backtest_nowcast.py`)
+- [ ] Step 8: notebook and README
 
 ## Reproduce
 
