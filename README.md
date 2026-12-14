@@ -22,9 +22,11 @@ revenue rate; since then the range has narrowed as more of the quarter's trading
 | Other revenue | 44 | 55 | 69 | 55 |
 | **Total revenue** | **1,306** | **1,430** | **1,610** | **1,216** |
 | Consumer spot trading volume, $ billions | 24.6 | 30.6 | 39.7 | 23.4 |
+| Institutional spot trading volume, $ billions | 120.6 | 137.3 | 164.9 | 111.1 |
+| Total spot trading volume, $ billions | 147.5 | 167.9 | 202.0 | 134.5 |
 
-P10 and P90 bound the 80% range. Consumer spot volume P50 is +31% on Q3'26 (80% range +5% to +70%); see
-[Consumer spot volume](#consumer-spot-volume). With a consensus figure of your own, `python scripts/q4_total.py --consensus <USD millions>`
+P10 and P90 bound the 80% range. Spot volume P50s are +31% on Q3'26 for consumer, +24% for institutional and
++25% for total; see [Spot trading volume](#spot-trading-volume). With a consensus figure of your own, `python scripts/q4_total.py --consensus <USD millions>`
 prints the probability that total revenue beats it. The repo stores no consensus.
 
 ## How it works
@@ -92,50 +94,83 @@ factor came out below 1, so the data would narrow the ranges rather than widen t
 
 ![Backtest calibration](reports/figures/fig13_backtest.png)
 
-## Consumer spot volume
+## Spot trading volume
 
-Coinbase reports consumer spot trading volume each quarter ($23.4 billion in Q3'26). The model estimates it as a share
-of Coinbase Exchange volume:
+Coinbase reports consumer and institutional spot trading volume each quarter ($23.4 billion and $111.1 billion in
+Q3'26, $134.5 billion in total). The model estimates consumer and total spot volume as shares of Coinbase Exchange
+volume; institutional is total minus consumer.
 
-- **Consumer volume = share × exchange volume.** The share (about 0.18–0.20 recently, 0.38 in early 2021) is treated
-  like the revenue rate: a hidden level that drifts from quarter to quarter, plus quarter-specific noise, with both
-  noise sizes estimated from the 2021–2026 history.
-- **One covariate earned its place.** Tested point-in-time on 2023–2026 quarters, the share rises when exchange volume
-  rises against the previous quarter: including that change cut the out-of-sample log error from 12.3% to 9.3% (RMSE).
-  Bitcoin's volatility regime made it worse (14.7%) and was left out.
-- **Same volume draws as revenue.** Q4 consumer volume = share × the exchange-volume draws behind the revenue estimate
-  (observed Oct 1–Dec 12 plus the simulated rest of the quarter), so the two estimates move together.
-- **Share P50 0.194** (80% range 0.164–0.229) against 0.184 in Q3'26. Exchange volume is running above Q3's pace, which
-  lifts both the volume and, through the covariate, the share.
+- **Volume = share × exchange volume.** Each share is treated like the revenue rate: a hidden level that drifts from
+  quarter to quarter, plus quarter-specific noise, with both noise sizes estimated from the 2021–2026 history. The
+  consumer share has fallen from 0.38 in early 2021 to about 0.18–0.20. Total spot volume runs slightly above exchange
+  volume (share about 1.06) because it includes trading that the public exchange tape does not show.
+- **Covariates tested point-in-time.** On 2023–2026 quarters, both shares rise when exchange volume rises against the
+  previous quarter. Including that change cut the consumer share's out-of-sample log error from 12.3% to 9.3% (RMSE),
+  and the total share's from 4.2% to 3.9%. The total-share gain is small, and it only matches last quarter's share
+  (3.9%). Bitcoin's volatility regime made both worse and was left out.
+- **Same volume draws as revenue.** Both shares multiply the exchange-volume draws behind the revenue estimate
+  (observed Oct 1–Dec 12 plus the simulated rest of the quarter), so all the Q4 figures move together.
+- **Consumer and total are drawn jointly.** Their share errors are correlated at 0.39: that is the correlation of the
+  two models' past one-quarter-ahead errors. Institutional volume is total minus consumer in each draw, and it stays
+  positive in every draw (P50 82% of total spot, 82.6% in Q3'26).
 
-Daily backtest on 2023–2026 quarters, using only what was public on each date (15 quarters; error is the log error of the
-P50):
+Daily backtest on 2023–2026 quarters, using only what was public on each date (15 quarters). Error is the log error of
+the P50.
 
-| Method | Median error, 19 days left | Inside 50% range | Inside 80% range | Median error, all dates |
-|---|---|---|---|---|
-| **Model (drifting share)** | **7.9%** | **60%** | **100%** | **14.3%** |
-| Last quarter's share | 9.6% | 40% | 60% | 13.8% |
-| Trailing four-quarter share | 11.3% | 13% | 47% | 16.1% |
+| 19 days left (as now) | Median error | Inside 50% range | Inside 80% range |
+|---|---|---|---|
+| **Consumer, model** | **7.7%** | **60%** | **100%** |
+| Consumer, last quarter's share | 9.6% | 40% | 60% |
+| Consumer, trailing four-quarter share | 11.3% | 13% | 47% |
+| **Total, model** | **6.2%** | **60%** | **87%** |
+| Total, last quarter's share | 6.7% | 60% | 80% |
+| Total, trailing four-quarter share | 7.7% | 47% | 73% |
+| **Institutional, model** | **6.1%** | **67%** | **93%** |
+| Institutional, last quarter's share | 5.9% | 53% | 73% |
+| Institutional, trailing four-quarter share | 8.3% | 40% | 73% |
 
-Late in the quarter the model is more accurate than either simple ratio, and its ranges are honest-to-wide: across all
-dates with 1–30 days left, 64% of outcomes fell inside the 50% range and 98% inside the 80% range. Early in the quarter
-the error is dominated by unknown volume, and no method does much better than another.
+Across all dates with 1–30 days left, the 50% and 80% ranges held the outcome:
 
-**Check against revenue.** Consumer transaction revenue divided by consumer spot volume implies a Q4 consumer take rate
-of 193 bps (80% range 157–236), the same as Q3'26 (192 bps) and inside its 2021–2026 range of 117–239 bps. No flag.
-The rate on spot volume has risen since Q4'25 partly because consumer revenue now includes prediction markets and
-derivatives, which spot volume does not count.
+- consumer: 61% and 98% (the 80% range is too wide)
+- total: 58% and 83%
+- institutional: 63% and 87%
+
+For consumer volume the model is more accurate late in the quarter than either simple ratio. For total and
+institutional volume it is about as accurate as last quarter's share; its gain there is an honest range. Simple ratios
+carry only the volume uncertainty, so their ranges are too narrow. Early in the quarter the error comes mostly from
+volume not yet traded, and no method does much better than another.
+
+**Check against revenue.** Segment transaction revenue divided by segment spot volume gives an implied take rate:
+
+| Q4'26 implied take rate, bps | P10 | P50 | P90 | Q3'26 | 2021–Q3'26 range |
+|---|---|---|---|---|---|
+| Consumer | 157 | 193 | 236 | 192 | 117–239 |
+| Institutional | 6.3 | 8.7 | 12.0 | 8.2 | 1.1–8.9 |
+
+Neither P50 is outside its history, so neither is flagged. Both sit at the top of their ranges, and the institutional
+P90 is above it. Spot volume does not count some of the revenue in either segment:
+
+- consumer revenue includes prediction markets and derivatives (from Q4'25)
+- institutional revenue includes derivatives (Deribit, from Q3'25)
+
+So the rate on spot volume is overstated from those dates, and a reading above the old range is not by itself a sign of
+an error.
 
 **Caveats.**
 
-- *Definition change (flagged).* Before Q2'26 Coinbase reported a broader consumer volume (spot plus stablecoin
-  trading, rounded to $1 billion). Those quarters are converted to spot by dividing by 1.064, the average ratio in the
-  three quarters both were reported (1.028, 1.099, 1.065). The factor is drawn with its uncertainty (80% range
-  1.038–1.090) and carried through the model; because the last five quarters are reported on the spot basis, it moves
-  the Q4 estimate by less than $0.1 billion.
-- Only 15 quarters back the backtest, and the share can shift with product launches that the exchange tape does not see.
+- *Definition change (flagged).* Before Q2'26 Coinbase reported a broader trading volume (spot plus stablecoin trading,
+  rounded to $1 billion). Those quarters are converted to spot using the average legacy-to-spot ratio in the three
+  quarters both were reported:
+  - consumer: 1.064 (1.028, 1.099, 1.065)
+  - total: 1.060 (1.002, 1.132, 1.049)
 
-![Consumer spot volume](reports/figures/fig14_consumer_volume.png)
+  Each factor is drawn with its uncertainty (80% ranges 1.038–1.090 and 1.013–1.109) and carried through the model.
+  Because the last five quarters are reported on the spot basis, setting either factor to its P10 or P90 moves the Q4
+  P50 by less than $0.1 billion for consumer and about $0.5 billion for total.
+- Only 15 quarters back the backtest. The shares can also shift with product launches and with institutional activity
+  that the exchange tape does not see.
+
+![Spot trading volume](reports/figures/fig14_spot_volume.png)
 
 ## FY2027
 
@@ -197,7 +232,7 @@ cd scripts
 ../.venv/bin/python nowcast_q4.py         # Step 4: daily Q4 nowcast
 ../.venv/bin/python ss_check.py           # Step 5: subscription & services
 ../.venv/bin/python q4_total.py           # Q4 total (add --consensus <USD millions> if you have one)
-../.venv/bin/python consumer_volume.py     # Q4 consumer spot volume and its backtest
+../.venv/bin/python spot_volume.py        # Q4 consumer, institutional and total spot volume; backtest
 ../.venv/bin/python mc_fy2027.py          # Step 6: FY2027
 ../.venv/bin/python backtest_nowcast.py   # Step 7: backtest
 ../.venv/bin/python build_notebook.py     # Step 8: notebooks/coinbase_revenue_nowcast.ipynb

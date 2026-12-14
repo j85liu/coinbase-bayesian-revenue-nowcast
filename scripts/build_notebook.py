@@ -51,6 +51,11 @@ show.iloc[[0, 14, 28, 42, 56, 63, 66, 69, 72]].round(2)"""),
     md("## Q4'26 by revenue line"),
     code("""display(Image(F / "fig11_q4_total.png"))
 total.round(0)"""),
+    md("Q4'26 spot trading volume, \\$B (consumer and total modelled; institutional = total - consumer, joint draws; "
+       "see *Spot trading volume* below):"),
+    code("""sv = pd.read_csv(D / "spot_volume_q4_2026.csv")
+vol_tab = sv[sv["metric"] == "spot_volume_usd"].set_index("kpi")[["p10", "p50", "p90", "q3_2026"]] / 1e9
+vol_tab.assign(qoq_p50=vol_tab["p50"] / vol_tab["q3_2026"] - 1).round(3)"""),
     md("## Method\n\n"
        "**1. Reported KPIs** (Step 1). Revenue lines, volumes and outlooks from 10-Qs/10-Ks and earnings exhibits, each "
        "with its source URL; restated and first-reported values kept apart; definition changes flagged "
@@ -111,6 +116,21 @@ pd.read_csv(D / "backtest_inflation.csv")"""),
         "19 days left (as now)"]
 cmp = cal[cal["subset"].isin(keep) & ~cal["version"].str.contains("inflation k")]
 cmp.pivot(index="subset", columns="version", values=["in_50", "in_80", "mean_pit"]).loc[keep].round(2)"""),
+    md("## Spot trading volume\n\n"
+       "Consumer and total spot volume = share x exchange volume, each log share a Kalman local level with quarter noise, "
+       "noise sizes by maximum likelihood. Legacy (pre-Q2'26) volume is converted to spot with the overlap-quarter "
+       "legacy/spot ratio, drawn with its uncertainty. Covariates were tested point-in-time and kept only if they lowered "
+       "out-of-sample log error: the quarter-on-quarter change in exchange volume was kept for both, BTC volatility for "
+       "neither. Both shares use the revenue nowcast's exchange-volume draws, and their errors are linked by a Gaussian "
+       "copula (correlation of past one-quarter-ahead errors); institutional = total - consumer, draw by draw."),
+    code("""display(Image(F / "fig14_spot_volume.png"))
+display(pd.read_csv(D / "spot_volume_model_test.csv").round(4))
+display(sv.drop(columns=["p25", "p75"]).round(3))
+s = pd.read_csv(D / "spot_volume_backtest_summary.csv")
+s[s["subset"].isin(["all as-of dates", "1-30 days left", "19 days left (as now)"])].round(3)"""),
+    md("Implied take rates are on spot volume, while segment transaction revenue includes products spot volume does not "
+       "count (consumer: prediction markets and derivatives from Q4'25; institutional: derivatives from Q3'25), so both "
+       "rates are overstated from those dates. A Q4 P50 outside the 2021-Q3'26 range is flagged; neither is."),
     md("## Limitations\n\n"
        "- **Small samples.** 23 quarters of revenue, 12 disclosure windows, 6 past crash spikes; the A/C split during a "
        "spike is a fixed 50/50 because score-based weights rest on 5 episodes.\n"
@@ -135,7 +155,7 @@ cmp.pivot(index="subset", columns="version", values=["in_50", "in_80", "mean_pit
        "SEC_USER_AGENT='name contact' python scripts/fetch_edgar.py\n"
        "python scripts/extract_filings.py && python scripts/build_reported_kpis.py && python scripts/build_quarterly.py\n"
        "cd scripts && python eda_step2.py && python eda_spike_decay.py && python kalman_rate.py && python nowcast_q4.py \\\n"
-       "  && python ss_check.py && python q4_total.py && python mc_fy2027.py && python backtest_nowcast.py \\\n"
+       "  && python ss_check.py && python q4_total.py && python spot_volume.py && python mc_fy2027.py && python backtest_nowcast.py \\\n"
        "  && python build_notebook.py\n"
        "```"),
 ]

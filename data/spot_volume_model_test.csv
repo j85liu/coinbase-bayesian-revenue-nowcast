@@ -1,0 +1,13 @@
+kpi,method,n,mean_log_err,rmse_log,mae_log,kept
+consumer,last,15,0.019,0.1227,0.1017,False
+consumer,trail4,15,-0.0023,0.1561,0.1254,False
+consumer,none,15,0.0194,0.1225,0.1016,False
+consumer,dV,15,0.0213,0.0927,0.0767,True
+consumer,rv,15,0.0321,0.1469,0.1304,False
+consumer,dV+rv,15,0.0318,0.1088,0.0914,False
+total,last,15,0.0033,0.0393,0.0302,False
+total,trail4,15,0.0101,0.0583,0.0469,False
+total,none,15,0.0048,0.0417,0.0325,False
+total,dV,15,0.0054,0.0394,0.0314,True
+total,rv,15,0.0051,0.0431,0.0343,False
+total,dV+rv,15,0.0055,0.0409,0.0344,False
