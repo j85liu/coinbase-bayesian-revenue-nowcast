@@ -30,6 +30,7 @@ Caveats
 | `nowcast_q4_2026_daily.csv` | `scripts/nowcast_q4.py` | One row per as-of date from Oct 1: model weights, observed exchange volume, rest-of-quarter volume and Q4 transaction revenue percentiles, rate percentiles, and the variance share of log revenue from the rate vs remaining volume. |
 | `remaining_volume_alternatives.csv` | `scripts/nowcast_q4.py` | As of the last data date: the same outputs for the model average (headline, with weights) and under each rest-of-quarter volume model alone, the 7-day-block variant, and a rate-volume correlation of +/-0.2. |
 | `rate_volume_dependence.csv` | `scripts/nowcast_q4.py` | Regression of rate surprises on volume surprises: quarterly (Kalman one-step) and inside the disclosure windows. |
+| `q4_2026_total.csv` | `scripts/q4_total.py` | Q4'26 revenue by line (transaction, S&S posterior, other revenue) and total: P10/P25/P50/P75/P90 in $M, plus an other-revenue drift sensitivity. `--consensus` (USD millions, user-supplied) prints P(total > consensus); no consensus is stored. |
 | `derived/` (ignored) | `scripts/nowcast_engine.py` and others | Caches and simulation draws (model log scores by data vintage; Q4'26 revenue, volume and rate draws). Rebuilt by the scripts. |
 | `ss_check_q4_2026.csv` | `scripts/ss_check.py` | Q4'26 S&S revenue by line (stablecoin, blockchain rewards, interest and finance fees, other) and bottom-up total, the prior from past outlook surprises, and the posterior (plus a 2025-onward sensitivity): P10/P50/P90 in $M, Q3'26 actuals, P(above the outlook high end). |
 
