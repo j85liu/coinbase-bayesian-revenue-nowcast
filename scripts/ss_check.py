@@ -9,6 +9,11 @@
 Lines are drawn independently and summed. Also tabulates past S&S outlook ranges against the actual as first reported
 (the outlook is on the basis in force when it was given).
 
+Posterior: the bottom-up total (approximated as lognormal) is combined with a prior from the company's track record,
+log(Q4 S&S) ~ N(log(outlook midpoint) + mean surprise, s.d. of surprise x sqrt(1 + 1/n)), where a surprise is
+log(actual / outlook midpoint) over the 13 past outlooks. The two are treated as independent signals (precision-weighted).
+The empirical share of past quarters above the high end is reported next to the posterior P(above $630M).
+
 Writes data/ss_check_q4_2026.csv and reports/figures/fig10_ss_check.png.
 """
 from pathlib import Path
@@ -16,6 +21,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from scipy.stats import norm
 
 from eda_step2 import AQUA, BLUE, FIG, GRAY, INK, INK2, NOTE, ORANGE
 from kalman_rate import kfilter
@@ -77,7 +83,30 @@ def past_outlooks(q):
     return o[["quarter", "disclosure_date", "value_low_usd", "value_high_usd", "subscription_services_revenue_first", "position"]]
 
 
-def figure(po, total, comps):
+def outlook_prior(po, since="2000Q1"):
+    p = po[(po["quarter"] != "2026Q4") & (po["quarter"] >= since)]
+    mid = (p["value_low_usd"] + p["value_high_usd"]) / 2
+    s_mid = np.log(p["subscription_services_revenue_first"] / mid)
+    s_hi = np.log(p["subscription_services_revenue_first"] / p["value_high_usd"])
+    n = len(s_mid)
+    mu = np.log(np.mean(OUTLOOK)) + s_mid.mean()
+    sd = s_mid.std(ddof=1) * np.sqrt(1 + 1 / n)
+    return dict(n=n, mean_surprise_mid=s_mid.mean(), sd_surprise_mid=s_mid.std(ddof=1), mean_surprise_high=s_hi.mean(),
+                share_above_high=(s_hi > 0).mean(), share_above_high_since_2025=(s_hi[p["quarter"] >= "2025Q1"] > 0).mean(),
+                mean_surprise_mid_since_2025=s_mid[p["quarter"] >= "2025Q1"].mean(), prior_mu=mu, prior_sd=sd)
+
+
+def combine(total, prior, rng):
+    lt = np.log(total)
+    m1, v1 = lt.mean(), lt.var()
+    m2, v2 = prior["prior_mu"], prior["prior_sd"] ** 2
+    v = 1 / (1 / v1 + 1 / v2)
+    m = v * (m1 / v1 + m2 / v2)
+    return np.exp(rng.normal(m, np.sqrt(v), N)), dict(bottom_up_mu=m1, bottom_up_sd=np.sqrt(v1), post_mu=m,
+                                                         post_sd=np.sqrt(v), weight_bottom_up=v / v1)
+
+
+def figure(po, total, comps, post=None, prior=None):
     fig, axs = plt.subplots(2, 1, figsize=(9, 7.4), gridspec_kw={"height_ratios": [1.5, 1]})
     ax = axs[0]
     po = po[po["quarter"] != "2026Q4"].reset_index(drop=True)
@@ -89,9 +118,13 @@ def figure(po, total, comps):
     t = len(po)
     ax.bar(t, (OUTLOOK[1] - OUTLOOK[0]) / 1e6, bottom=OUTLOOK[0] / 1e6, width=0.55, color=GRAY, alpha=0.45, lw=0)
     p10, p50, p90 = np.percentile(total, [10, 50, 90]) / 1e6
-    ax.errorbar([t], [p50], yerr=[[p50 - p10], [p90 - p50]], fmt="o", color=BLUE, ms=6, capsize=3, lw=1.6)
-    ax.annotate(f"Q4'26 model: P50 ${p50:.0f}M\nP10-P90 ${p10:.0f}-{p90:.0f}M\noutlook ${OUTLOOK[0] / 1e6:.0f}-{OUTLOOK[1] / 1e6:.0f}M",
-                (t, p90), xytext=(-8, 6), textcoords="offset points", ha="right", va="bottom", fontsize=7.5, color=INK)
+    ax.errorbar([t - 0.15], [p50], yerr=[[p50 - p10], [p90 - p50]], fmt="o", color=BLUE, ms=5, capsize=3, lw=1.4)
+    q10, q50, q90 = np.percentile(post, [10, 50, 90]) / 1e6
+    ax.errorbar([t + 0.15], [q50], yerr=[[q50 - q10], [q90 - q50]], fmt="o", color=ORANGE, ms=6, capsize=3, lw=1.8)
+    ax.annotate(f"bottom-up (blue): P50 \\${p50:.0f}M, P10-P90 {p10:.0f}-{p90:.0f}\n"
+                f"posterior with outlook track record (orange):\nP50 \\${q50:.0f}M, P10-P90 {q10:.0f}-{q90:.0f}; "
+                f"P(> \\${OUTLOOK[1] / 1e6:.0f}M) {(post > OUTLOOK[1]).mean():.0%}",
+                (t, min(p10, q10)), xytext=(8, -10), textcoords="offset points", ha="right", va="top", fontsize=7.5, color=INK)
     ax.set_xticks(list(x) + [t], list(po["quarter"].str.replace("20", "'", n=1)) + ["'26Q4"], fontsize=7.5)
     ax.plot([], [], "s", color=GRAY, alpha=0.45, ms=9, label="company outlook range (single value: a point or floor)")
     ax.plot([], [], "o", color=INK, ms=5, label="actual, as first reported")
@@ -134,6 +167,8 @@ def main():
         comps[LABEL[c]], sds[c] = rw_draws(q[c], rng)
     total = sum(comps.values())
     po = past_outlooks(q)
+    prior = outlook_prior(po)
+    post, comb = combine(total, prior, rng)
 
     print(f"USDC x fed funds, Q4'26 (USDC to {last_u}, fed funds to {last_r}, then held): ${uxf / 1e6:.0f}M; "
           f"avg USDC ${u_avg / 1e9:.1f}B, avg fed funds {ff_avg:.2f}%")
@@ -155,8 +190,31 @@ def main():
     for c in ["value_low_usd", "value_high_usd", "subscription_services_revenue_first"]:
         show[c] = show[c] / 1e6
     print(show[show["quarter"] != "2026Q4"].round(0).to_string(index=False))
+    print("\noutlook track record:", {k: round(float(v), 4) for k, v in prior.items()})
+    print("combination:", {k: round(float(v), 4) for k, v in comb.items()})
+    pp = np.percentile(post, [10, 50, 90]) / 1e6
+    pr = np.exp(prior["prior_mu"] + np.array([-1.2816, 0, 1.2816]) * prior["prior_sd"]) / 1e6
+    print(f"prior from track record: P10/50/90 {pr.round(0)}; posterior: {pp.round(0)}")
+    print(f"P(S&S > ${OUTLOOK[1] / 1e6:.0f}M): bottom-up {(total > OUTLOOK[1]).mean():.2f}, prior "
+          f"{1 - norm.cdf((np.log(OUTLOOK[1]) - prior['prior_mu']) / prior['prior_sd']):.2f}, posterior {(post > OUTLOOK[1]).mean():.2f};"
+          f" empirical share of past quarters above the high end {prior['share_above_high']:.2f} (n={prior['n']})")
+    prior25 = outlook_prior(po, since="2025Q1")
+    post25, _ = combine(total, prior25, np.random.default_rng(4))
+    p25 = np.percentile(post25, [10, 50, 90]) / 1e6
+    print(f"sensitivity, track record since 2025 only (n={prior25['n']}, mean surprise {prior25['mean_surprise_mid']:+.3f}): "
+          f"posterior P10/50/90 {p25.round(0)}, P(> high end) {(post25 > OUTLOOK[1]).mean():.2f}")
+    out = pd.concat([out, pd.DataFrame([
+        dict(line="S&S prior from outlook track record", p10_musd=pr[0], p50_musd=pr[1], p90_musd=pr[2]),
+        dict(line="S&S posterior (bottom-up x track record)", p10_musd=pp[0], p50_musd=pp[1], p90_musd=pp[2]),
+        dict(line="S&S posterior, track record since 2025 (sensitivity)", p10_musd=p25[0], p50_musd=p25[1], p90_musd=p25[2])])])
+    out["p_above_outlook_high"] = np.nan
+    out.loc[out["line"] == "S&S total", "p_above_outlook_high"] = (total > OUTLOOK[1]).mean()
+    out.loc[out["line"] == "S&S posterior (bottom-up x track record)", "p_above_outlook_high"] = (post > OUTLOOK[1]).mean()
+    out.loc[out["line"].str.contains("since 2025"), "p_above_outlook_high"] = (post25 > OUTLOOK[1]).mean()
     out.round(3).to_csv(ROOT / "data" / "ss_check_q4_2026.csv", index=False)
-    figure(po, total, comps)
+    (ROOT / "data" / "derived").mkdir(parents=True, exist_ok=True)
+    np.save(ROOT / "data" / "derived" / "q4_2026_ss_draws.npy", post)
+    figure(po, total, comps, post, prior)
 
 
 if __name__ == "__main__":

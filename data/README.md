@@ -31,7 +31,7 @@ Caveats
 | `remaining_volume_alternatives.csv` | `scripts/nowcast_q4.py` | As of the last data date: the same outputs for the model average (headline, with weights) and under each rest-of-quarter volume model alone, the 7-day-block variant, and a rate-volume correlation of +/-0.2. |
 | `rate_volume_dependence.csv` | `scripts/nowcast_q4.py` | Regression of rate surprises on volume surprises: quarterly (Kalman one-step) and inside the disclosure windows. |
 | `derived/` (ignored) | `scripts/nowcast_engine.py` and others | Caches and simulation draws (model log scores by data vintage; Q4'26 revenue, volume and rate draws). Rebuilt by the scripts. |
-| `ss_check_q4_2026.csv` | `scripts/ss_check.py` | Q4'26 S&S revenue by line (stablecoin, blockchain rewards, interest and finance fees, other) and total: P10/P50/P90 in $M, with Q3'26 actuals. |
+| `ss_check_q4_2026.csv` | `scripts/ss_check.py` | Q4'26 S&S revenue by line (stablecoin, blockchain rewards, interest and finance fees, other) and bottom-up total, the prior from past outlook surprises, and the posterior (plus a 2025-onward sensitivity): P10/P50/P90 in $M, Q3'26 actuals, P(above the outlook high end). |
 
 `raw/` (gitignored) holds downloaded filings. Refresh scripts: `refresh_coinbase_candles.py`, `refresh_usdc.py`, `refresh_fred.py`, `fetch_edgar.py` (set `SEC_USER_AGENT` in the environment).
 
