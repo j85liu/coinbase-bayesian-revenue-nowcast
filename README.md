@@ -12,7 +12,8 @@ simulated rather than assumed away.
 - [x] Data refresh scripts (Coinbase Exchange, DefiLlama, FRED, SEC EDGAR)
 - [x] Step 1: reported KPIs and disclosures from SEC filings (`data/reported_kpis.csv`, `data/disclosures.csv`)
 - [x] Step 2: EDA and mappings (`reports/figures/`), including the post-spike volume decay analysis
-- [ ] Steps 3-8: state-space mappings, daily nowcast, stablecoin model, Monte Carlo, backtest, notebook
+- [x] Step 3: latent transaction-revenue rate on exchange volume (Kalman filter on quarters and partial-quarter windows), with an out-of-sample comparison against simple rules (`scripts/kalman_rate.py`)
+- [ ] Steps 4-8: daily nowcast, stablecoin model, Monte Carlo, backtest, notebook
 
 ## Reproduce
 

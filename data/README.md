@@ -25,6 +25,8 @@ Caveats
 | `quarterly_mapping.csv` | `scripts/build_quarterly.py` | Public daily data by quarter joined to the KPIs, with take rates and mapping ratios. |
 | `partial_quarter_check.csv` | `scripts/eda_step2.py` | Transaction revenue per $ of exchange volume inside each partial-quarter window vs the full quarter. |
 | `volume_spikes.csv` | `scripts/eda_spike_decay.py` | Past exchange-volume spikes and their decay. |
+| `rate_state.csv` | `scripts/kalman_rate.py` | Per quarter: the transaction-revenue rate on exchange volume (bps), the window rate, and the Kalman prior / post-window / filtered moments (log bps). |
+| `rate_backtest.csv` | `scripts/kalman_rate.py` | Out-of-sample forecasts of each quarter's rate from 2023Q1 (parameters re-estimated on data available at the time) and PIT values for calibration. |
 
 `raw/` (gitignored) holds downloaded filings. Refresh scripts: `refresh_coinbase_candles.py`, `refresh_usdc.py`, `refresh_fred.py`, `fetch_edgar.py` (set `SEC_USER_AGENT` in the environment).
 

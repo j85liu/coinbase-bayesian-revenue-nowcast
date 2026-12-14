@@ -7,6 +7,8 @@ data/*
 !data/kpis_from_filings.csv
 !data/volume_spikes.csv
 !data/partial_quarter_check.csv
+!data/rate_state.csv
+!data/rate_backtest.csv
 
 .venv/
 __pycache__/
